@@ -1,0 +1,168 @@
+# Pages CMS (https://app.pagescms.org): what the site's editor can change.
+# Each work is one JSON file in content/works. Saving commits it; GitHub Actions then rebuilds the site.
+media:
+  input: assets/works
+  output: assets/works
+  categories: [image, video]
+  rename: safe
+  maxsize: 5MB
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: works
+    label: 作品
+    icon: Album02
+    type: collection
+    path: content/works
+    filename: "{primary}.json"
+    format: json
+    create:
+      label: 新增作品
+    view:
+      primary: title
+      fields: [order, slug, context, year]
+      sort: [order, title, year]
+      search: [title, slug, summary]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: slug
+        label: 網址代號
+        type: string
+        required: true
+        pattern: "^[A-Za-z0-9-]+$"
+        description: 作品網址會是 ryanhsieh.xyz/**代號**/，只能用英文、數字和 -。建立後不要改，改了舊連結會失效。
+      - name: order
+        label: 排序（曲目編號）
+        type: number
+        required: true
+        description: 1 排最前面。首頁唱盤和作品頁的編號都照這個順序。
+      - name: title
+        label: 標題
+        type: string
+        required: true
+      - name: context
+        label: 出品
+        type: string
+        description: 例如「客戶案」「DTE Studio」「Pratt Institute」。含「客戶案」或「DTE」會排在 Side A，其他在 Side B。
+      - name: year
+        label: 年份
+        type: string
+      - name: tags
+        label: 分類
+        type: select
+        options:
+          multiple: true
+          values: [動態影像, 平面設計, 網頁設計]
+      - name: summary
+        label: 一句話說明
+        type: text
+        description: 也會用在 Google 搜尋結果和分享預覽，建議 80 字內。
+      - name: cover
+        label: 封面圖
+        type: image
+        description: 還沒做 CD 盒封面的新作品，首頁會先用這張裁成正方形。沒填就用內容裡的第一張圖。
+      - name: color
+        label: 側標色
+        type: string
+        pattern: "^(#[0-9a-fA-F]{6})?$"
+        description: 換頁色帶與 CD 側標的顏色，格式 #ba5822。沒填用黑色。
+      - name: hidden
+        label: 先不公開
+        type: boolean
+        description: 打開後這件作品不會出現在網站上。
+      - name: vimeo
+        label: Vimeo 網址（額外）
+        type: string
+        list: true
+        description: 內容區塊裡沒放到的影片才填這裡。
+      - name: links
+        label: 外部連結
+        type: object
+        list: true
+        fields:
+          - { name: text, label: 文字, type: string }
+          - { name: href, label: 網址, type: string }
+      - name: credits
+        label: 製作名單
+        type: object
+        list: true
+        fields:
+          - { name: role, label: 職務, type: string }
+          - { name: name, label: 名字, type: string }
+      - name: blocks
+        label: 內容
+        type: block
+        list: true
+        blockKey: t
+        blocks:
+          - name: sec
+            label: 子專案標題
+            fields:
+              - { name: text, label: 標題, type: string }
+          - name: h
+            label: 小標
+            fields:
+              - { name: text, label: 文字, type: text }
+          - name: p
+            label: 段落
+            fields:
+              - { name: text, label: 文字, type: text }
+          - name: img
+            label: 圖片
+            fields:
+              - { name: src, label: 圖片, type: image }
+              - { name: w, type: number, hidden: true }
+              - { name: h, type: number, hidden: true }
+              - { name: file, type: string, hidden: true }
+          - name: vimeo
+            label: Vimeo 影片
+            fields:
+              - { name: id, label: 影片 ID, type: string, description: "vimeo.com/**917417023** 粗體這段數字" }
+              - { name: title, label: 影片標題, type: string }
+              - { name: w, type: number, hidden: true }
+              - { name: h, type: number, hidden: true }
+              - { name: duration, type: number, hidden: true }
+              - { name: poster, type: boolean, hidden: true }
+          - name: video
+            label: 循環短片（mp4）
+            fields:
+              - { name: src, label: 影片檔, type: file }
+              - { name: poster, label: 預覽圖, type: image }
+              - { name: w, type: number, hidden: true }
+              - { name: h, type: number, hidden: true }
+              - { name: file, type: string, hidden: true }
+          - name: link
+            label: 連結
+            fields:
+              - { name: text, label: 文字, type: string }
+              - { name: href, label: 網址, type: string }
+          - name: hr
+            label: 分隔線
+            fields:
+              - { name: note, label: 備註（不會顯示）, type: string }
+          - name: cite
+            label: 引用來源
+            fields:
+              - { name: pre, label: 前文, type: string }
+              - { name: text, label: 連結文字, type: string }
+              - { name: href, label: 網址, type: string }
+              - { name: post, label: 後文, type: string }
+      - name: gallery
+        label: 圖庫（舊版欄位）
+        type: object
+        list: true
+        hidden: true
+        fields:
+          - { name: src, type: image }
+          - { name: cap, type: string }
+      - name: source
+        type: string
+        hidden: true
+      - name: nimg
+        type: number
+        hidden: true
