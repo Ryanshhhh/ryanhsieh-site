@@ -1,6 +1,6 @@
 {
-  "order": 1,
   "slug": "KlassiC",
+  "order": 1,
   "title": "KlassiC",
   "context": "客戶案",
   "year": "2024",
@@ -8,254 +8,255 @@
     "平面設計",
     "動態影像"
   ],
-  "summary": "眼鏡品牌社群貼文、平面與短影音。子專案：TYPE 心跳加速、Titanium 7.0（首次用 Midjourney 算圖後製合成）、For Quirky Living、5K 高輕系。",
-  "color": "#ba5822",
+  "summary": "眼鏡品牌社群貼文、平面與短影音製作。子專案：TYPE 心跳加速、Titanium 7.0（首次用 Midjourney 算圖後製合成）、For Quirky Living、5K 高輕系。",
   "cover": "",
+  "color": "#ba5822",
+  "hidden": false,
   "vimeo": [],
   "links": [],
   "credits": [],
-  "gallery": [],
   "blocks": [
     {
-      "t": "h",
-      "text": "→Motion & Video"
+      "text": "→Motion & Video",
+      "t": "h"
     },
     {
-      "t": "h",
-      "text": "→Graphic Design"
+      "text": "→Graphic Design",
+      "t": "h"
     },
     {
-      "t": "h",
-      "text": "→Creative Direction"
+      "text": "→Creative Direction",
+      "t": "h"
     },
     {
-      "t": "p",
-      "text": "負責品牌各項視覺整合，包含社群貼文、拍攝企劃、平面視覺設計與各項短影音發想與製作。\n此外也包含店舖製作物輸出、協調印刷輸出和跨部門溝通。近期又加上使用AI合成方式，製作形象視覺與廣告素材。"
+      "text": "負責品牌各項視覺整合，包含社群貼文、拍攝企劃、平面視覺設計與各項短影音發想與製作。\n此外也包含店舖製作物輸出、協調印刷輸出和跨部門溝通。近期又加上使用AI合成方式，製作形象視覺與廣告素材。",
+      "t": "p"
     },
     {
-      "t": "p",
-      "text": "Responsible for the brand's visual work across social media posts, shoot planning, graphic design and short-form video, from concept to production. Also handled in-store materials, print coordination and cross-department communication, and more recently used AI compositing to create campaign visuals and ad assets."
+      "text": "Responsible for the brand's visual work across social media posts, shoot planning, graphic design and short-form video, from concept to production. Also handled in-store materials, print coordination and cross-department communication, and more recently used AI compositing to create campaign visuals and ad assets.",
+      "t": "p"
     },
     {
       "t": "hr"
     },
     {
-      "t": "sec",
-      "text": "TYPE 心跳加速"
+      "text": "TYPE 心跳加速",
+      "t": "sec"
     },
     {
-      "t": "p",
-      "text": "Role→概念發想、影像側拍、影片剪輯、平面設計\n「TYPE - 心跳加速」以 3C 產品中，新型 TYPE - C 做為概念，字體沿用 TYPE - C 的形狀，形象則致敬 90 年代的電視影集與廣告，略有浮誇的表現情緒，呼應著在不同地點、時間，戴上「TYPE - 心」便讓人心跳加速。\n“TYPE – Heartbeat Acceleration” takes the new Type-C connector found in 3C products as its concept. The lettering follows the shape of the Type-C plug, and the look pays homage to 1990s TV dramas and commercials with a slightly over-the-top emotional tone: wherever and whenever you put on “TYPE – Heart”, your heart starts racing."
+      "text": "Role→概念發想、影像側拍、影片剪輯、平面設計\n「TYPE - 心跳加速」以 3C 產品中，新型 TYPE - C 做為概念，字體沿用 TYPE - C 的形狀，形象則致敬 90 年代的電視影集與廣告，略有浮誇的表現情緒，呼應著在不同地點、時間，戴上「TYPE - 心」便讓人心跳加速。\n“TYPE – Heartbeat Acceleration” takes the new Type-C connector found in 3C products as its concept. The lettering follows the shape of the Type-C plug, and the look pays homage to 1990s TV dramas and commercials with a slightly over-the-top emotional tone: wherever and whenever you put on “TYPE – Heart”, your heart starts racing.",
+      "t": "p"
     },
     {
-      "t": "vimeo",
       "id": "917417023",
       "title": "TYPE – Heartbeat Acceleration",
-      "duration": 36,
       "w": 960,
       "h": 768,
-      "poster": true
+      "duration": 36,
+      "poster": true,
+      "t": "vimeo"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/01.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230327-type-lookbook_1-4x5.jpg"
+      "file": "230327-type-lookbook_1-4x5.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/02.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230327-type-lookbook_2.jpg"
+      "file": "230327-type-lookbook_2.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/03.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230327-type-lookbook_4.jpg"
+      "file": "230327-type-lookbook_4.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/04.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230327-type-lookbook_3.jpg"
+      "file": "230327-type-lookbook_3.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/05.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230327-type-lookbook_5.jpg"
+      "file": "230327-type-lookbook_5.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/06.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230327-type-lookbook_6.jpg"
+      "file": "230327-type-lookbook_6.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/07.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230327-type-lookbook_7.jpg"
+      "file": "230327-type-lookbook_7.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/08.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230327-type-lookbook_8-4x5.jpg"
+      "file": "230327-type-lookbook_8-4x5.jpg",
+      "t": "img"
     },
     {
       "t": "hr"
     },
     {
-      "t": "sec",
-      "text": "For Quirky Living"
+      "text": "For Quirky Living",
+      "t": "sec"
     },
     {
-      "t": "p",
-      "text": "Role→概念發想、影像側拍、影片剪輯、平面設計\n在熾熱夏季的都市叢林中，KlassiC. 挑戰平凡。利用強烈的顏色呈現個人主義，硬接色塊風格，搭配鏡框上的飛行鑄件圖樣，For Quirky Living 重新定義，征服街頭，釋放您夏日的冒險精神。\nIn the sweltering urban jungle of summer, KlassiC. defies the ordinary. Bold colors and hard-edged color blocking express individuality, paired with the aviator-inspired cast details on the frames. For Quirky Living redefines street style and unleashes your sense of summer adventure."
+      "text": "Role→概念發想、影像側拍、影片剪輯、平面設計\n在熾熱夏季的都市叢林中，KlassiC. 挑戰平凡。利用強烈的顏色呈現個人主義，硬接色塊風格，搭配鏡框上的飛行鑄件圖樣，For Quirky Living 重新定義，征服街頭，釋放您夏日的冒險精神。\nIn the sweltering urban jungle of summer, KlassiC. defies the ordinary. Bold colors and hard-edged color blocking express individuality, paired with the aviator-inspired cast details on the frames. For Quirky Living redefines street style and unleashes your sense of summer adventure.",
+      "t": "p"
     },
     {
-      "t": "vimeo",
       "id": "921413447",
       "title": "For Quirky Living",
-      "duration": 30,
       "w": 960,
       "h": 1707,
-      "poster": true
+      "duration": 30,
+      "poster": true,
+      "t": "vimeo"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/09.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230621-lookbook_1.jpg"
+      "file": "230621-lookbook_1.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/10.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230621-lookbook_2.jpg"
+      "file": "230621-lookbook_2.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/11.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230621-lookbook_7.jpg"
+      "file": "230621-lookbook_7.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/12.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230621-lookbook_4.jpg"
+      "file": "230621-lookbook_4.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/13.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230621-lookbook_3.jpg"
+      "file": "230621-lookbook_3.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/14.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230621-lookbook_6.jpg"
+      "file": "230621-lookbook_6.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/15.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230621-lookbook_5.jpg"
+      "file": "230621-lookbook_5.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/16.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "230621-lookbook_8.jpg"
+      "file": "230621-lookbook_8.jpg",
+      "t": "img"
     },
     {
       "t": "hr"
     },
     {
-      "t": "sec",
-      "text": "5K 高輕系"
+      "text": "5K 高輕系",
+      "t": "sec"
     },
     {
-      "t": "p",
-      "text": "平面設計形象以 Laboratory / Smart Casual 兩棲風格詮釋；Laboratory（實驗室）還原團隊對於鏡框設計打磨的核心理念，純淨白袍是專業、是專注、亦是創造力的連結，具體展現於本次細節上。\nThe visuals interpret the collection through two sides, Laboratory and Smart Casual. Laboratory reflects the team’s core philosophy of meticulously refined frame design: the pristine white lab coat stands for professionalism, focus and creativity, all embodied in the details of this collection."
+      "text": "平面設計形象以 Laboratory / Smart Casual 兩棲風格詮釋；Laboratory（實驗室）還原團隊對於鏡框設計打磨的核心理念，純淨白袍是專業、是專注、亦是創造力的連結，具體展現於本次細節上。\nThe visuals interpret the collection through two sides, Laboratory and Smart Casual. Laboratory reflects the team’s core philosophy of meticulously refined frame design: the pristine white lab coat stands for professionalism, focus and creativity, all embodied in the details of this collection.",
+      "t": "p"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/17.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "HD_look-book-220111_1.jpg"
+      "file": "HD_look-book-220111_1.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/18.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "HD_look-book-220111_2.jpg"
+      "file": "HD_look-book-220111_2.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/19.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "HD_look-book-220111_3.jpg"
+      "file": "HD_look-book-220111_3.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/20.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "HD_look-book-220111_4.jpg"
+      "file": "HD_look-book-220111_4.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/21.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "HD_look-book-220111_5.jpg"
+      "file": "HD_look-book-220111_5.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/22.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "HD_look-book-220111_6.jpg"
+      "file": "HD_look-book-220111_6.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/23.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "HD_look-book-220111_7.jpg"
+      "file": "HD_look-book-220111_7.jpg",
+      "t": "img"
     },
     {
-      "t": "img",
       "src": "assets/works/KlassiC/24.jpg",
       "w": 1200,
       "h": 1500,
-      "file": "HD_look-book-220111_8.jpg"
+      "file": "HD_look-book-220111_8.jpg",
+      "t": "img"
     }
   ],
+  "gallery": [],
   "source": "https://ryanhsieh.xyz/KlassiC",
   "nimg": 24
 }
