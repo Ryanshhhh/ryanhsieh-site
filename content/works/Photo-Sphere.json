@@ -1,0 +1,122 @@
+{
+  "order": 9,
+  "slug": "Photo-Sphere",
+  "title": "Photo Sphere",
+  "context": "個人實驗",
+  "year": "2019",
+  "tags": [
+    "動態影像",
+    "攝影"
+  ],
+  "summary": "Pixel 3 全景模式拍攝同一地點的時間變化。",
+  "color": "#aa9683",
+  "cover": "",
+  "vimeo": [
+    "https://vimeo.com/358954320"
+  ],
+  "links": [],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Motion Design, Photography"
+    },
+    {
+      "t": "h",
+      "text": "→Device: Google Pixel 3"
+    },
+    {
+      "t": "p",
+      "text": "Photo Sphere 是一個實驗性的數位攝影合集，全部的照片皆以 Google Pixel 3 智慧型手機的環景攝影模式拍攝。透過尚未合成前的處理機制，捕捉同一個地點不同時間變化與延續性。藉以思考照片上的時間郵戳是否還是如相機照片般單一、甚至只捕捉當下的瞬間。\nPhoto Sphere is an experimental, casual project shot entirely on a Pixel 3. Its panorama mode builds a continuous time stamp within a single photo, showing several narratives in one photograph."
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Photo-Sphere/01.jpg",
+      "w": 1080,
+      "h": 1080,
+      "file": "Screenshot_20190612-2009552.png"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Photo-Sphere/02.jpg",
+      "w": 1080,
+      "h": 1080,
+      "file": "Screenshot_20190613-155909.png"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Photo-Sphere/03.jpg",
+      "w": 1076,
+      "h": 393,
+      "file": "Screenshot_20190607-1505562.png"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Photo-Sphere/04.jpg",
+      "w": 1080,
+      "h": 314,
+      "file": "Screenshot_20190613-160151.png"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Photo-Sphere/05.jpg",
+      "w": 1080,
+      "h": 1080,
+      "file": "Screenshot_20190613-184717.png"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Photo-Sphere/06.jpg",
+      "w": 1076,
+      "h": 175,
+      "file": "Screenshot_20190612-200127.png"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Photo-Sphere/07.jpg",
+      "w": 1080,
+      "h": 1080,
+      "file": "Screenshot_20190615-173032.png"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Photo-Sphere/08.jpg",
+      "w": 1056,
+      "h": 421,
+      "file": "Screenshot_20190607-1539122.png"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Photo-Sphere/09.jpg",
+      "w": 1073,
+      "h": 428,
+      "file": "Screenshot_20190610-1054142.png"
+    },
+    {
+      "t": "vimeo",
+      "id": "358954320",
+      "title": "Photo Sphere",
+      "duration": 16,
+      "w": 960,
+      "h": 965,
+      "poster": true
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Photo-Sphere/10.jpg",
+      "w": 1080,
+      "h": 336,
+      "file": "Screenshot_20190615-173116.png"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Photo-Sphere/11.jpg",
+      "w": 1080,
+      "h": 1080,
+      "file": "Screenshot_20190614-182720.png"
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/Photo-Sphere",
+  "nimg": 11
+}

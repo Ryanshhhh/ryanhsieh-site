@@ -1,0 +1,110 @@
+{
+  "order": 12,
+  "slug": "Wasting-Time-on-the-Internet",
+  "title": "Wasting Time on the Internet",
+  "context": "Pratt Institute",
+  "year": "2018",
+  "tags": [
+    "動態影像"
+  ],
+  "summary": "混剪網路素材與反浪費時間內容的雜訊影像。",
+  "color": "#84c0ad",
+  "cover": "",
+  "vimeo": [
+    "https://vimeo.com/300085048"
+  ],
+  "links": [],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Motion Design"
+    },
+    {
+      "t": "p",
+      "text": "隨著科技的發展，逐漸有一派聲音告訴大眾不要把時間資本浪費在網路上。然而諷刺的是，這些宣導內容依然是上傳於虛擬空間，利用我們的寶貴時間來關注。\n在這個影片中，以混合網路上的素材為出發點，找出這些諷刺的內容。並以雜訊、混亂的堆疊，來體現網路世界持續劫持我們的注意力。沉浸於影片的同時忽略了時間，但抽離虛擬環境時，時間已流逝。\nIn this video, I gathered raw material from the internet related to my argument and used digital artifacts as a starting point.\nRemixing this cultural material exposes the irony of the content uploaded to cyberspace: it tells us our time is precious and valuable, yet we still lose our time to it."
+    },
+    {
+      "t": "vimeo",
+      "id": "300085048",
+      "title": "Wasting Time on the Internet",
+      "duration": 30,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Wasting-Time-on-the-Internet/01.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "Comp-1-0-00-00-00.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Wasting-Time-on-the-Internet/02.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "Comp-1-0-00-06-00.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Wasting-Time-on-the-Internet/03.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "Comp-1-0-00-08-00.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Wasting-Time-on-the-Internet/04.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "Comp-1-0-00-10-00.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Wasting-Time-on-the-Internet/05.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "Comp-1-0-00-12-00.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Wasting-Time-on-the-Internet/06.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "Comp-1-0-00-16-00.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Wasting-Time-on-the-Internet/07.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "Comp-1-0-00-20-00.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Wasting-Time-on-the-Internet/08.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "Comp-1-0-00-24-00.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Wasting-Time-on-the-Internet/09.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "Comp-1-0-00-28-00.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Wasting-Time-on-the-Internet/10.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "Comp-1-0-00-29-29.jpg"
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/Wasting-Time-on-the-Internet",
+  "nimg": 10
+}

@@ -1,0 +1,54 @@
+{
+  "order": 4,
+  "slug": "Meier-Q",
+  "title": "Meier.Q",
+  "context": "客戶案",
+  "year": "2024–2026",
+  "tags": [
+    "動態影像"
+  ],
+  "summary": "依每週主題剪輯品牌影片。",
+  "color": "#98654b",
+  "cover": "",
+  "vimeo": [
+    "https://vimeo.com/917405851"
+  ],
+  "links": [
+    {
+      "text": "更多影片（Instagram）",
+      "href": "https://www.instagram.com/meierq/reels/"
+    }
+  ],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Video"
+    },
+    {
+      "t": "p",
+      "text": "依據每週不同的主題與企劃剪輯符合品牌形象的短片。"
+    },
+    {
+      "t": "link",
+      "href": "https://www.instagram.com/meierq/reels/",
+      "text": "→更多影片（Meier.Q Instagram）"
+    },
+    {
+      "t": "p",
+      "text": "Edited short videos for weekly themes and campaigns, keeping each one in line with the brand’s image."
+    },
+    {
+      "t": "vimeo",
+      "id": "917405851",
+      "title": "Meier.Q Reels",
+      "duration": 30,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/Meier-Q",
+  "nimg": 1
+}

@@ -1,0 +1,73 @@
+{
+  "order": 15,
+  "slug": "About-Time-Travel-in-Time",
+  "title": "About Time: Travel in Time",
+  "context": "Pratt Institute",
+  "year": "2019",
+  "tags": [
+    "平面設計",
+    "編輯設計"
+  ],
+  "summary": "2013 電影《About Time》劇本書重新設計，拆成三冊、拿掉角色名。",
+  "color": "#9aa3b5",
+  "cover": "",
+  "vimeo": [],
+  "links": [],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Graphic Design\n→Editorial"
+    },
+    {
+      "t": "p",
+      "text": "重新設計『真愛每一天』的電影劇本書，來體現人類只能一次專注在一個事件是個幻象。這系列的書將原本的劇本重新編排並分散於三本書之中，每當劇中的時間與場景跳躍轉換時，讀者將會被引導至另一本書。\n同時，此劇本中所有角色的名稱亦被移除。讀者將不會知道哪句台詞是屬於哪位角色。希望藉此讓看的人讀的同時徜徉於時間的河流中並跟隨著故事跳躍時空。\nA redesign of the script book for About Time, the 2013 film, arguing that the idea that we can only deal with one thing at a time is an illusion that constrains how we live. I divided the whole script across three books; every time the story jumps in time and space, a footnote sends the reader to another book.\nAll character names are removed too, so readers never know who speaks each line and drift through time with the story."
+    },
+    {
+      "t": "video",
+      "src": "assets/works/About-Time-Travel-in-Time/01.mp4",
+      "poster": "assets/works/About-Time-Travel-in-Time/01.jpg",
+      "w": 640,
+      "h": 360,
+      "file": "book.gif"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/About-Time-Travel-in-Time/02.jpg",
+      "w": 1000,
+      "h": 750,
+      "file": "About-time_1-Web.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/About-Time-Travel-in-Time/03.jpg",
+      "w": 1000,
+      "h": 750,
+      "file": "About-time_2-Web.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/About-Time-Travel-in-Time/04.jpg",
+      "w": 1000,
+      "h": 750,
+      "file": "About-time_3-Web.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/About-Time-Travel-in-Time/05.jpg",
+      "w": 1000,
+      "h": 750,
+      "file": "About-time_4-Web.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/About-Time-Travel-in-Time/06.jpg",
+      "w": 750,
+      "h": 1000,
+      "file": "About-time_5-Web.jpg"
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/About-Time-Travel-in-Time",
+  "nimg": 6
+}

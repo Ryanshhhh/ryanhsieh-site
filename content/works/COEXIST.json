@@ -1,0 +1,155 @@
+{
+  "order": 11,
+  "slug": "COEXIST",
+  "title": "COEXIST©",
+  "context": "Pratt Institute",
+  "year": "2018",
+  "tags": [
+    "網頁設計",
+    "動態影像",
+    "思辨設計"
+  ],
+  "summary": "100 年後複製人類意識處理資訊與情緒的虛擬服務（思辨設計）。",
+  "color": "#fe0000",
+  "cover": "",
+  "vimeo": [
+    "https://vimeo.com/306226922"
+  ],
+  "links": [],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Web Design"
+    },
+    {
+      "t": "h",
+      "text": "→Motion Design"
+    },
+    {
+      "t": "h",
+      "text": "→Speculative Design"
+    },
+    {
+      "t": "p",
+      "text": "資訊傳輸的速度在虛擬世界裡遠遠超過人類的處理能耐。逐漸演變成為了獲取更多資訊而追逐時間的世界。COEXIST 是一個設計幻象，試想於未來 100 年人類的新科技。\nCOEXIST 是一個虛擬服務，複製出一個自我意識於虛擬世界中幫人類處理資訊、情感與知識的獲取。藉此讓人類於時間中獲取時間，並壓縮活動所需時間，來換取更多的體驗。\nIn cyberspace, information moves faster than humans can process it, and the world has turned into a chase for time in order to take in more information.\nCOEXIST is a speculative exploration of a technology 100 years from now: a company that lets people clone their consciousness into the virtual world, where the clone handles digital information, emotion, knowledge and intellectual growth on their behalf."
+    },
+    {
+      "t": "vimeo",
+      "id": "306226922",
+      "title": "COEXIST©",
+      "duration": 20,
+      "w": 960,
+      "h": 720,
+      "poster": true
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/01.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "Home.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/02.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "about_1.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/03.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "about_2.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/04.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "buy_1.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/05.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "buy_2.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/06.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "experience_1.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/07.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "experience_2.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/08.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "experience_3.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/09.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "explore_1.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/10.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "explore_2.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/11.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "explore_3.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/12.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "install_1.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/13.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "install_2.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/14.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "install_3.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/COEXIST/15.jpg",
+      "w": 1600,
+      "h": 975,
+      "file": "install_4.jpg"
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/COEXIST",
+  "nimg": 16
+}

@@ -1,0 +1,89 @@
+{
+  "order": 8,
+  "slug": "Countdown",
+  "title": "Countdown",
+  "context": "Pratt Institute MFA 論文",
+  "year": "2019",
+  "tags": [
+    "網頁設計",
+    "動態影像",
+    "平面設計"
+  ],
+  "summary": "多時性（polychronic time）論文專案，收集 2019 跨年倒數影像，分三個時區。",
+  "color": "#8d7275",
+  "cover": "",
+  "vimeo": [
+    "https://vimeo.com/324410117"
+  ],
+  "links": [],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Web Design"
+    },
+    {
+      "t": "h",
+      "text": "→Motion & Video"
+    },
+    {
+      "t": "h",
+      "text": "→Graphic Design"
+    },
+    {
+      "t": "p",
+      "text": "Countdown為研究所畢業製作，利用網站與影片的架構探討時間的線性與『多時性』。在其網路空間中，收集了使用者拍攝的2019跨年倒數時刻，以多樣視角構成同一個時間；並置三個國家的跨年活動，讓同一個經驗橫跨多樣的時間。\n同時於網站中，分為三個時區。由各分區動態海報中的時間戳記，顯示出網路世界時間的延伸性。於1月1日發生的事情，在某些使用者虛擬時戳中可能是過去，也可以是未來。\nCountdown is my MFA thesis project: a website where people experience polychronic time through a re-edited visual narrative that crosses time and space. The New Year countdown is a global mega-event.\nI gathered Instagram posts of the countdown filmed in different places at the same moment, and supercut them into a set of videos so viewers can perceive different experiences of the same event simultaneously."
+    },
+    {
+      "t": "vimeo",
+      "id": "324410117",
+      "title": "Countdown",
+      "duration": 125,
+      "w": 960,
+      "h": 177,
+      "poster": true
+    },
+    {
+      "t": "video",
+      "src": "assets/works/Countdown/01.mp4",
+      "poster": "assets/works/Countdown/01.jpg",
+      "w": 1280,
+      "h": 800,
+      "file": "thumbnail.gif"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Countdown/02.jpg",
+      "w": 1500,
+      "h": 2250,
+      "file": "poster-final_2_web.jpg"
+    },
+    {
+      "t": "video",
+      "src": "assets/works/Countdown/03.mp4",
+      "poster": "assets/works/Countdown/03.jpg",
+      "w": 1280,
+      "h": 850,
+      "file": "poster_ny.gif"
+    },
+    {
+      "t": "video",
+      "src": "assets/works/Countdown/04.mp4",
+      "poster": "assets/works/Countdown/04.jpg",
+      "w": 1280,
+      "h": 850,
+      "file": "poster_ldn.gif"
+    },
+    {
+      "t": "video",
+      "src": "assets/works/Countdown/05.mp4",
+      "poster": "assets/works/Countdown/05.jpg",
+      "w": 1280,
+      "h": 850,
+      "file": "poster_tw.gif"
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/Countdown",
+  "nimg": 5
+}

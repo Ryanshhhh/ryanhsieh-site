@@ -1,0 +1,157 @@
+{
+  "order": 6,
+  "slug": "Masthead-Magazine",
+  "title": "Masthead Magazine",
+  "context": "DTE Studio",
+  "year": "2020",
+  "tags": [
+    "網頁設計",
+    "動態影像"
+  ],
+  "summary": "Web Design、Motion。Behind the Issue 影片（On: Technology / Aliens / Design）、Fashion Week IG Story、Q+A Banner、頁面動畫。",
+  "color": "#363d4f",
+  "cover": "",
+  "vimeo": [
+    "https://vimeo.com/439426935",
+    "https://vimeo.com/439436800",
+    "https://vimeo.com/439434638",
+    "https://vimeo.com/439435297",
+    "https://vimeo.com/439443786",
+    "https://vimeo.com/439447568",
+    "https://vimeo.com/439459966"
+  ],
+  "links": [
+    {
+      "text": "Mastheadmagazine.com",
+      "href": "https://mastheadmagazine.com"
+    }
+  ],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Mastheadmagazine.com"
+    },
+    {
+      "t": "h",
+      "text": "→Web Design, Motion & Video"
+    },
+    {
+      "t": "p",
+      "text": "Studio: DTE Studio\nDesigner: Adam Delisi, Ryan Hsieh\nCreative Director: Melissa Jones"
+    },
+    {
+      "t": "vimeo",
+      "id": "439426935",
+      "title": "Site Walkthrough",
+      "duration": 52,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Masthead-Magazine/01.jpg",
+      "w": 1600,
+      "h": 4672,
+      "file": "Masthead-Intro.jpg"
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "sec",
+      "text": "Behind the Issue (Video)"
+    },
+    {
+      "t": "h",
+      "text": "→On: Technology"
+    },
+    {
+      "t": "vimeo",
+      "id": "439436800",
+      "title": "Behind the Issue: Technology",
+      "duration": 55,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "h",
+      "text": "→On: Aliens"
+    },
+    {
+      "t": "vimeo",
+      "id": "439434638",
+      "title": "Behind the Issue: Aliens",
+      "duration": 47,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "h",
+      "text": "→On: Design"
+    },
+    {
+      "t": "vimeo",
+      "id": "439435297",
+      "title": "Behind the Issue: Design",
+      "duration": 42,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "sec",
+      "text": "Fashion Week (Instagram Story)"
+    },
+    {
+      "t": "vimeo",
+      "id": "439443786",
+      "title": "Fashion Week Stories",
+      "duration": 20,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "sec",
+      "text": "Q+A Banner"
+    },
+    {
+      "t": "vimeo",
+      "id": "439447568",
+      "title": "Q+A Banners",
+      "duration": 20,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "sec",
+      "text": "Page Animation"
+    },
+    {
+      "t": "vimeo",
+      "id": "439459966",
+      "title": "Page Animations",
+      "duration": 10,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/Masthead-Magazine",
+  "nimg": 2
+}

@@ -1,0 +1,385 @@
+{
+  "order": 10,
+  "slug": "Polychronic-and-Time-Ideology",
+  "title": "Polychronic and Time Ideology",
+  "context": "Pratt Institute",
+  "year": "2019",
+  "tags": [
+    "動態影像",
+    "平面設計",
+    "裝置設計"
+  ],
+  "summary": "四個子專案：多時性文化論述、24:7（兩時區生活比較影像裝置）、The Time that Stays on Top（攝影／Riso）、A Rumor Based on a Kiss（敘事小冊）。",
+  "color": "#606060",
+  "cover": "",
+  "vimeo": [
+    "https://vimeo.com/267914035",
+    "https://vimeo.com/294977987"
+  ],
+  "links": [
+    {
+      "text": "Wolfgang Ernst（引用文獻）",
+      "href": "http://www.sternberg-press.com/index.php?pageId=1767&l=en&bookId=660"
+    }
+  ],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Motion Design"
+    },
+    {
+      "t": "h",
+      "text": "→Graphic Design"
+    },
+    {
+      "t": "p",
+      "text": "時間不只是系統或科學定律，同時也是人類的感知。亞里斯多德曾說：「如果靈魂不存在，那時間存在嗎？……如果沒人計算時間的軌跡，那便無東西可計算。」\n時間自古以來與人類的關係密不可分。時間影響人類的文化、生活的經驗。在『多時性文化』中，人們可以同時做很多事情，時間對此文化的人較自由且有彈性。\nTime is not only a system or an object of scientific study; it is also a human perception. Aristotle once said, “If the soul does not exist, does time exist? … If no one is counting time, there is nothing to count.”\nPeople live with time and count on it to reflect their presence."
+    },
+    {
+      "t": "video",
+      "src": "assets/works/Polychronic-and-Time-Ideology/01.mp4",
+      "poster": "assets/works/Polychronic-and-Time-Ideology/01.jpg",
+      "w": 654,
+      "h": 516,
+      "file": "thesis-book.gif"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/02.jpg",
+      "w": 1600,
+      "h": 1265,
+      "file": "Thesis-Scan_1.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/03.jpg",
+      "w": 1600,
+      "h": 1265,
+      "file": "Thesis-Scan_2.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/04.jpg",
+      "w": 1600,
+      "h": 1265,
+      "file": "Thesis-Scan_3.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/05.jpg",
+      "w": 1600,
+      "h": 1265,
+      "file": "Thesis-Scan_4.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/06.jpg",
+      "w": 1600,
+      "h": 1265,
+      "file": "Thesis-Scan_5.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/07.jpg",
+      "w": 1600,
+      "h": 1265,
+      "file": "Thesis-Scan_6.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/08.jpg",
+      "w": 1600,
+      "h": 1265,
+      "file": "Thesis-Scan_7.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/09.jpg",
+      "w": 1600,
+      "h": 1265,
+      "file": "Thesis-Scan_8.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/10.jpg",
+      "w": 1600,
+      "h": 1265,
+      "file": "Thesis-Scan_9.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/11.jpg",
+      "w": 1600,
+      "h": 1265,
+      "file": "thesis-book-mock.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/12.jpg",
+      "w": 1600,
+      "h": 814,
+      "file": "spread-compile.jpg"
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/13.jpg",
+      "w": 612,
+      "h": 792,
+      "file": "Intro_2-web.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/14.jpg",
+      "w": 612,
+      "h": 792,
+      "file": "Intro_2-web.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/15.jpg",
+      "w": 612,
+      "h": 792,
+      "file": "Intro_3-web.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/16.jpg",
+      "w": 1500,
+      "h": 332,
+      "file": "To-warp_2-web.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/17.jpg",
+      "w": 1500,
+      "h": 332,
+      "file": "To-warp_2-web.jpg"
+    },
+    {
+      "t": "vimeo",
+      "id": "267914035",
+      "title": "Time Expression",
+      "duration": 45,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "video",
+      "src": "assets/works/Polychronic-and-Time-Ideology/18.mp4",
+      "poster": "assets/works/Polychronic-and-Time-Ideology/18.jpg",
+      "w": 960,
+      "h": 540,
+      "file": "time_PPP.gif"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/19.jpg",
+      "w": 1500,
+      "h": 332,
+      "file": "To-warp_1-web.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/20.jpg",
+      "w": 1500,
+      "h": 332,
+      "file": "To-warp_1-web.jpg"
+    },
+    {
+      "t": "video",
+      "src": "assets/works/Polychronic-and-Time-Ideology/21.mp4",
+      "poster": "assets/works/Polychronic-and-Time-Ideology/21.jpg",
+      "w": 432,
+      "h": 648,
+      "file": "polychronic-poster-2.gif"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/22.jpg",
+      "w": 1600,
+      "h": 1111,
+      "file": "Bookmock_5.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/23.jpg",
+      "w": 1600,
+      "h": 1053,
+      "file": "Bookmock_1.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/24.jpg",
+      "w": 1600,
+      "h": 1111,
+      "file": "Bookmock_2.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/25.jpg",
+      "w": 1600,
+      "h": 1111,
+      "file": "Bookmock_3.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/26.jpg",
+      "w": 1600,
+      "h": 1098,
+      "file": "Bookmock_4.jpg"
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "sec",
+      "text": "24:7"
+    },
+    {
+      "t": "h",
+      "text": "→Video"
+    },
+    {
+      "t": "h",
+      "text": "→Installation Design"
+    },
+    {
+      "t": "p",
+      "text": "虛擬世界的跨地域性，使人產生如精神分裂般的日常經驗。在紐約的期間，時常感受到資訊使時間消耗的延遲。因為身處於和家鄉不同的地域，橫跨12小時的時差，每天起床時，都需要先快速處理過去時間所累積的資訊，才能開始新的一天。\n此影片24:7，並置兩側的生活，以小時為單位，以秒為距離來讓觀者同時體驗兩個世界的時間韻律。\nCyberspace breaks geographical boundaries and creates a split, schizophrenic kind of everyday experience. Living across two time zones 12 hours apart, I wanted to resolve the delay in communication between the two places. Every morning I first had to catch up on everything that had piled up overnight across the sea, and only then could I live in the time where I actually was."
+    },
+    {
+      "t": "vimeo",
+      "id": "294977987",
+      "title": "24:7",
+      "duration": 24,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "sec",
+      "text": "The Time that Stays on Top"
+    },
+    {
+      "t": "h",
+      "text": "→Photography"
+    },
+    {
+      "t": "h",
+      "text": "→Risograph"
+    },
+    {
+      "t": "h",
+      "text": "→Graphic Design"
+    },
+    {
+      "t": "p",
+      "text": "時間的感知隨著觀者的角度而產生變化。城市就像一個巨大的時間標記，殘碎的貼紙、海報與廣告傳單層層相疊在各式物件上。這些層疊的碎片讓物件成為了『多時性』，時間封存的承載物。\nOur sense of time shifts with perspective. The city is a giant time stamp: fragments of stickers, posters and flyers layered on top of each other turn every surface around the city into a spatial time stamp."
+    },
+    {
+      "t": "cite",
+      "pre": "[Text Resource: ",
+      "href": "http://www.sternberg-press.com/index.php?pageId=1767&l=en&bookId=660",
+      "text": "Wolfgang Ernst",
+      "post": "]"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/27.jpg",
+      "w": 1471,
+      "h": 903,
+      "file": "TonTop.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/28.jpg",
+      "w": 1600,
+      "h": 492,
+      "file": "top-2.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/29.jpg",
+      "w": 1600,
+      "h": 492,
+      "file": "top-3.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/30.jpg",
+      "w": 1600,
+      "h": 492,
+      "file": "top-4.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/31.jpg",
+      "w": 1600,
+      "h": 492,
+      "file": "top-5.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/32.jpg",
+      "w": 1600,
+      "h": 492,
+      "file": "top-6-copy.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/33.jpg",
+      "w": 1600,
+      "h": 492,
+      "file": "top-7-copy.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Polychronic-and-Time-Ideology/34.jpg",
+      "w": 1600,
+      "h": 492,
+      "file": "top-8-copy.jpg"
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "sec",
+      "text": "A Rumor Based on a Kiss"
+    },
+    {
+      "t": "h",
+      "text": "→Visual Narrative"
+    },
+    {
+      "t": "p",
+      "text": "這本小冊子擷取了不同影集的時間標記，重新塑造橫跨虛擬時間與地點的故事。\nThis small booklet takes time marks from different TV episodes and recombines them into an alternate narrative across cyber time and space."
+    },
+    {
+      "t": "video",
+      "src": "assets/works/Polychronic-and-Time-Ideology/35.mp4",
+      "poster": "assets/works/Polychronic-and-Time-Ideology/35.jpg",
+      "w": 1274,
+      "h": 826,
+      "file": "tv-book2.gif"
+    },
+    {
+      "t": "video",
+      "src": "assets/works/Polychronic-and-Time-Ideology/36.mp4",
+      "poster": "assets/works/Polychronic-and-Time-Ideology/36.jpg",
+      "w": 1274,
+      "h": 826,
+      "file": "tv-book-script2.gif"
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/Polychronic-and-Time-Ideology",
+  "nimg": 34
+}

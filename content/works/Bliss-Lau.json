@@ -1,0 +1,89 @@
+{
+  "order": 7,
+  "slug": "Bliss-Lau",
+  "title": "Bliss Lau",
+  "context": "DTE Studio",
+  "year": "2020",
+  "tags": [
+    "動態影像"
+  ],
+  "summary": "Motion Design。萬花筒折射首頁 banner；戒指設計系統頁用 3D 戒指模型合成與材質切換動畫。",
+  "color": "#949f9e",
+  "cover": "",
+  "vimeo": [
+    "https://vimeo.com/437274491",
+    "https://vimeo.com/437274437",
+    "https://vimeo.com/437274517",
+    "https://vimeo.com/437274592",
+    "https://vimeo.com/437279420"
+  ],
+  "links": [
+    {
+      "text": "Blisslau.com",
+      "href": "https://blisslau.com"
+    }
+  ],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Blisslau.com"
+    },
+    {
+      "t": "h",
+      "text": "→Motion Design"
+    },
+    {
+      "t": "p",
+      "text": "Studio: DTE Studio\nClient: Bliss Lau\nCreative Director: Melissa Jones\nBliss Lau網頁改版，以萬花筒為概念，設計首頁動態Banner，以呈現像鑽石般折射與反射的切面。並在戒指的「設計系統」頁面利用現有的戒指3D模型製作動態合成圖與材質變換動畫。\nFor the Bliss Lau website redesign, I designed animated homepage banners based on a kaleidoscope, showing facets that refract and reflect like a diamond. For the rings’ design system page, I used the existing 3D ring models to create animated composites and material-change animations."
+    },
+    {
+      "t": "vimeo",
+      "id": "437274491",
+      "title": "Homepage Banner 1",
+      "duration": 10,
+      "w": 960,
+      "h": 563,
+      "poster": true
+    },
+    {
+      "t": "vimeo",
+      "id": "437274437",
+      "title": "Homepage Banner 2",
+      "duration": 12,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "vimeo",
+      "id": "437274517",
+      "title": "Homepage Banner 3",
+      "duration": 12,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "vimeo",
+      "id": "437274592",
+      "title": "Design Technology Exploded",
+      "duration": 7,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "vimeo",
+      "id": "437279420",
+      "title": "Ring Render",
+      "duration": 8,
+      "w": 960,
+      "h": 384,
+      "poster": true
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/Bliss-Lau",
+  "nimg": 1
+}

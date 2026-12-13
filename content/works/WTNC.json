@@ -1,0 +1,60 @@
+{
+  "order": 2,
+  "slug": "WTNC",
+  "title": "WTNC",
+  "context": "客戶案",
+  "year": "2024",
+  "tags": [
+    "動態影像"
+  ],
+  "summary": "社群影片剪輯，與 Article No. 合作活動影片與 logo 動畫。",
+  "color": "#fe6ece",
+  "cover": "",
+  "vimeo": [
+    "https://vimeo.com/921426244",
+    "https://vimeo.com/921423740",
+    "https://vimeo.com/921426373"
+  ],
+  "links": [],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Motion & Video"
+    },
+    {
+      "t": "p",
+      "text": "依據品牌調性，剪輯社群影音與Article No. 聯名活動影片與 Logo 動畫製作。\nEdited social media videos in line with the brand’s tone, along with event videos for the Article No. collaboration and logo animations."
+    },
+    {
+      "t": "vimeo",
+      "id": "921426244",
+      "title": "WTNC TV A",
+      "duration": 7,
+      "w": 960,
+      "h": 1707,
+      "poster": true
+    },
+    {
+      "t": "vimeo",
+      "id": "921423740",
+      "title": "WTNC Japan",
+      "duration": 17,
+      "w": 960,
+      "h": 1707,
+      "poster": true
+    },
+    {
+      "t": "vimeo",
+      "id": "921426373",
+      "title": "WTNC TV B",
+      "duration": 26,
+      "w": 960,
+      "h": 1657,
+      "poster": true
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/WTNC",
+  "nimg": 1
+}

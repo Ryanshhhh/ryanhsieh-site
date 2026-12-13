@@ -1,0 +1,66 @@
+{
+  "order": 13,
+  "slug": "More-is-the-New-Normal",
+  "title": "More is the New Normal",
+  "context": "Pratt Institute",
+  "year": "2018",
+  "tags": [
+    "平面設計",
+    "動態影像"
+  ],
+  "summary": "關於多重性與科技的詩體文字。",
+  "color": "#de6182",
+  "cover": "",
+  "vimeo": [
+    "https://vimeo.com/306229280"
+  ],
+  "links": [],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Web Design"
+    },
+    {
+      "t": "h",
+      "text": "→Motion Design"
+    },
+    {
+      "t": "p",
+      "text": "We are many. We are multiple.\nUnder the filter of technology.\nOne thing is an illusion.\nWe are splintered everywhere.\nWhat you see is not what you get.\nNo choices.\nYou have no choices.\nThis world is losing control.\nIt’s always more than you think.\nMore is the new normal."
+    },
+    {
+      "t": "vimeo",
+      "id": "306229280",
+      "title": "More is the New Normal",
+      "duration": 90,
+      "w": 960,
+      "h": 579,
+      "poster": true
+    },
+    {
+      "t": "img",
+      "src": "assets/works/More-is-the-New-Normal/01.jpg",
+      "w": 1424,
+      "h": 2024,
+      "file": "More-passwords.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/More-is-the-New-Normal/02.jpg",
+      "w": 1424,
+      "h": 2024,
+      "file": "More-color.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/More-is-the-New-Normal/03.jpg",
+      "w": 1424,
+      "h": 2024,
+      "file": "More-me.jpg"
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/More-is-the-New-Normal",
+  "nimg": 4
+}

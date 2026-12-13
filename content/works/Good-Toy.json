@@ -1,0 +1,119 @@
+{
+  "order": 5,
+  "slug": "Good-Toy",
+  "title": "傑大好玩具 Good Toy",
+  "context": "客戶案",
+  "year": "2021",
+  "tags": [
+    "平面設計",
+    "動態影像"
+  ],
+  "summary": "鐵道模型店：既有 logo 動畫、電商 banner、店內宣傳、社群尺寸延伸。",
+  "color": "#009cff",
+  "cover": "",
+  "vimeo": [],
+  "links": [],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Graphic Design"
+    },
+    {
+      "t": "h",
+      "text": "→Motion Design"
+    },
+    {
+      "t": "p",
+      "text": "Good Toy 傑大好玩具為列車微縮模型專賣店，主要代理日本列車品牌及歐洲模型造景品牌。\n此專案主要負責將原有的 Logo 動態化，並配合不同活動製作行銷素材，主要類型有電商 Banner、店面宣傳資訊與社群媒體貼文的尺寸轉換。\nGood Toy is a specialty store for model trains, carrying Japanese train brands and European scenery-modeling brands. I animated the existing logo and created marketing materials for its campaigns, including e-commerce banners, in-store promotions and social media posts resized for each format."
+    },
+    {
+      "t": "video",
+      "src": "assets/works/Good-Toy/01.mp4",
+      "poster": "assets/works/Good-Toy/01.jpg",
+      "w": 1280,
+      "h": 720,
+      "file": "logo-animation-N-2.gif"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Good-Toy/02.jpg",
+      "w": 1600,
+      "h": 1000,
+      "file": "115-banner.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Good-Toy/03.jpg",
+      "w": 1600,
+      "h": 2262,
+      "file": "210409--rgb-01.-texjpg.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Good-Toy/04.jpg",
+      "w": 1600,
+      "h": 1295,
+      "file": "New-Template_T-1.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Good-Toy/05.jpg",
+      "w": 1600,
+      "h": 1000,
+      "file": "Thalys-PBKA-banner-B.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Good-Toy/06.jpg",
+      "w": 1600,
+      "h": 560,
+      "file": "36-700-Banner_2.png"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Good-Toy/07.jpg",
+      "w": 1600,
+      "h": 2262,
+      "file": "bestseller-rgb.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Good-Toy/08.jpg",
+      "w": 1250,
+      "h": 1013,
+      "file": "New-Template_T-3.png"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Good-Toy/09.jpg",
+      "w": 1040,
+      "h": 1040,
+      "file": "210315_10.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Good-Toy/10.jpg",
+      "w": 1600,
+      "h": 2262,
+      "file": "210409--rgb-02.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Good-Toy/11.jpg",
+      "w": 750,
+      "h": 750,
+      "file": ".jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Good-Toy/12.jpg",
+      "w": 1600,
+      "h": 560,
+      "file": "210429_Rec.jpg"
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/Good-Toy",
+  "nimg": 13
+}

@@ -1,0 +1,329 @@
+{
+  "order": 14,
+  "slug": "Crisis-in-New-York-Noise-Depression",
+  "title": "Crisis in New York: Noise & Depression",
+  "context": "Pratt Institute（與 Yuxin Chai 合作）",
+  "year": "2018",
+  "tags": [
+    "動態影像",
+    "裝置設計",
+    "思辨設計"
+  ],
+  "summary": "曼哈頓噪音與憂鬱研究，NYC 資料地圖＋25 位居民訪談；產出 Noise Tree、Miniature 聲音裝置、Concrete Jungle 噪音轉節拍器。",
+  "color": "#868467",
+  "cover": "",
+  "vimeo": [
+    "https://vimeo.com/266603241",
+    "https://vimeo.com/318647794",
+    "https://vimeo.com/267032251"
+  ],
+  "links": [
+    {
+      "text": "Yuxin Chai",
+      "href": "https://chaiyuxin.org/"
+    }
+  ],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Motion Design"
+    },
+    {
+      "t": "h",
+      "text": "→Installation Design"
+    },
+    {
+      "t": "h",
+      "text": "→Speculative Design"
+    },
+    {
+      "t": "h",
+      "text": "Team work with: Yuxin Chai"
+    },
+    {
+      "t": "p",
+      "text": "此項計畫為研究曼哈頓地區居民對噪音與憂鬱傾向的關聯。我們先瀏覽紐約市的資料庫並製圖了解目標對象的主要分布區域，從而進行田野調查，實際走訪這些街道與心理諮商醫院。\n採訪了25位居民後，我們整理出其中的關聯性與反饋。並用設計來回應及反思噪音對曼哈頓居民所造成的心理危害。\nAn interdisciplinary project researching the relationship between noise and depression in Manhattan. We started by overlaying data maps, then moved into grounded-theory research, interviewing 25 people in Manhattan parks. The challenge was the variety of ways to engage, which led us to a set of design responses that look at the subject from different angles."
+    },
+    {
+      "t": "vimeo",
+      "id": "266603241",
+      "title": "Noise & Depression",
+      "duration": 49,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/01.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "depression-noise_1.00_00_01_06.Still002.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/02.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "depression-noise_1.00_00_03_22.Still003.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/03.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "depression-noise_1.00_00_14_28.Still005.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/04.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "depression-noise_1.00_00_20_19.Still006.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/05.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "depression-noise_1.00_00_23_06.Still007.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/06.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "depression-noise_1.00_00_24_24.Still009.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/07.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "depression-noise_1.00_00_32_00.Still010.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/08.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "depression-noise_1.00_00_35_22.Still011.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/09.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "depression-noise_1.00_00_39_18.Still012.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/10.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "depression-noise_1.00_00_43_06.Still013.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/11.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "depression-noise_1.00_00_44_16.Still014.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/12.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "depression-noise_1.00_00_45_22.Still015.jpg"
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "sec",
+      "text": "Prototype Artifact"
+    },
+    {
+      "t": "p",
+      "text": "公園為許多城市用來作為忙碌及吵雜生活的調節器，並能有效降低噪音污染。但曼哈頓多數的公園，因為周遭的施工環境與地理位置，失去了調節的功能，依然充滿各式噪音。我們希望透過此雕塑來反映失能的公園設置。\nParks should be the places that reduce a city’s noise. Yet most parks in Manhattan are still polluted by the noise around them, such as construction. In response, we built a structure, “Noise Tree”, to show how sound pollution undermines what a park is for."
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/13.jpg",
+      "w": 1600,
+      "h": 899,
+      "file": "noise-tree-3.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/14.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "noise-tree-9.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/15.jpg",
+      "w": 1600,
+      "h": 899,
+      "file": "noise-tree-11.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/16.jpg",
+      "w": 1600,
+      "h": 899,
+      "file": "noise-tree-16.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/17.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "noise-tree.jpg"
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "sec",
+      "text": "Response I - Miniature"
+    },
+    {
+      "t": "p",
+      "text": "把大自然的聲音與體驗帶回城市中，Miniature是個聲音裝置，將四季大自然的聲音混合並放置於帳篷之中，以此回應都市噪音污染，並邀請路人們到此放鬆。\nMiniature is a sound installation that plays a remix of nature’s sounds for passers-by to stop and rest in. It aims to make “urban green” more convincing through a multi-sensory experience: a space where pedestrians can immerse themselves in a natural soundscape and escape the noise of the city. The sound follows the four seasons, from water and wind to the varied sounds of living things."
+    },
+    {
+      "t": "vimeo",
+      "id": "318647794",
+      "title": "Miniature",
+      "duration": 323,
+      "w": 960,
+      "h": 960,
+      "poster": true
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/18.jpg",
+      "w": 1600,
+      "h": 1200,
+      "file": "IMG_4968.JPG"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/19.jpg",
+      "w": 1600,
+      "h": 1200,
+      "file": "IMG_4945.JPG"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/20.jpg",
+      "w": 1600,
+      "h": 1200,
+      "file": "IMG_4948.JPG"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/21.jpg",
+      "w": 1600,
+      "h": 1200,
+      "file": "IMG_4959.JPG"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/22.jpg",
+      "w": 1600,
+      "h": 1200,
+      "file": "IMG_4942.JPG"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/23.jpg",
+      "w": 1600,
+      "h": 1200,
+      "file": "IMG_4943.JPG"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/24.jpg",
+      "w": 1600,
+      "h": 1200,
+      "file": "IMG_4940.JPG"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/25.jpg",
+      "w": 1600,
+      "h": 1200,
+      "file": "IMG_4975.JPG"
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "sec",
+      "text": "Response II - Concrete Jungle"
+    },
+    {
+      "t": "p",
+      "text": "Concrete Jungle 噪音調節器，用來裝置於吵雜環境周遭，將噪音化為節拍。以此回應噪音污染的城市環境。\nConcrete Jungle is a speculative noise modulator that turns noise into beats. The short film demonstrates how it works."
+    },
+    {
+      "t": "vimeo",
+      "id": "267032251",
+      "title": "Concrete Jungle",
+      "duration": 65,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/26.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "DR_2fine.00_00_14_10.Still001.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/27.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "DR_2fine.00_00_14_22.Still002.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/28.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "DR_2fine.00_00_17_09.Still003.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/29.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "DR_2fine.00_00_28_09.Still004.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/30.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "DR_2fine.00_00_36_23.Still005.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Crisis-in-New-York-Noise-Depression/31.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "DR_2fine.00_00_40_21.Still006.jpg"
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/Crisis-in-New-York-Noise-Depression",
+  "nimg": 32
+}

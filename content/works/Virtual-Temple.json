@@ -1,0 +1,225 @@
+{
+  "order": 17,
+  "slug": "Virtual-Temple",
+  "title": "Virtual Temple",
+  "context": "Pratt Institute",
+  "year": "2018",
+  "tags": [
+    "動態影像",
+    "裝置設計",
+    "思辨設計"
+  ],
+  "summary": "100 年後的虛擬祭拜，保留五行、簡化儀式；自我參拜（漣漪）與祭祖（線香煙）兩種模式。頁面引用 Frank Mckenna 照片。",
+  "color": "#f4f4f4",
+  "cover": "",
+  "vimeo": [
+    "https://vimeo.com/249473858",
+    "https://vimeo.com/249473765"
+  ],
+  "links": [],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Motion Design\n→Installation Design\n→Speculative Design"
+    },
+    {
+      "t": "p",
+      "text": "當佛、道教的信徒在對著佛像/神像拜拜的時候，其實是在對自我的心靈反思。剩下的儀式與神像皆是後人所建立起來的。時至今日，有些廟宇也在思考全球暖化下，這些儀式的改革。例如在台灣的行天宮，開始實施減香與金紙，並同時也減少供品的儀式。\n此設計裝置思考100年後的未來，虛擬參拜的流程。簡化多餘的儀式用物，回到信徒當下的心靈反思層面。同時，保留這些儀式最初的五元素，亦即『金、木、水、火、土』。\nWhen followers of traditional religion worship the figure of a god, they are really reflecting on their own minds; the figure itself is often not real.\nWhat if we let go of the elaborate figures of gods and the redundant parts of the ritual, and simplified it to focus on worship itself, while keeping the five elements and five senses of the traditional temple? Virtual Temple speculates on worship 100 years from now, in response to global warming and to the culture of ritual."
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/01.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "MERGE.jpg"
+    },
+    {
+      "t": "sec",
+      "text": "God with Figure"
+    },
+    {
+      "t": "p",
+      "text": "Taoism and Buddhism are the main traditional religions in Taiwan. People pray to the figures of gods to make their wishes. In this belief, a god is a reflection of our mind and an invisible spirit, yet people tend to give gods a visible form based on records and imagination."
+    },
+    {
+      "t": "sec",
+      "text": "Traditional Worship"
+    },
+    {
+      "t": "p",
+      "text": "People with different needs pray to different gods, making wishes for themselves or their families, or honoring their ancestors. Each figure comes with its own offerings and ceremonies, to show respect to the gods and the ancestors."
+    },
+    {
+      "t": "sec",
+      "text": "Five Elements in Religion"
+    },
+    {
+      "t": "p",
+      "text": "The five elements are gold, wood, water, fire and earth. Traditional religion in Taiwan represents each with a different offering: gold is paper money, wood is incense, water is holy water, fire is light and earth is yellow ash."
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/02.jpg",
+      "w": 1334,
+      "h": 750,
+      "file": "23600657_10208198812727472_612836441_o.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/03.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "frank-mckenna-132736-copy.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/04.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "frank-mckenna-132736.jpg"
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "sec",
+      "text": "Design Response"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/05.jpg",
+      "w": 1600,
+      "h": 2092,
+      "file": "Pro2_poster-4-RGB.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/06.jpg",
+      "w": 1600,
+      "h": 2092,
+      "file": "Pro2_poster-3RGB.jpg"
+    },
+    {
+      "t": "sec",
+      "text": "Self-Worship Mode"
+    },
+    {
+      "t": "p",
+      "text": "In self-worship mode, a ripple stands for the power of a prayer. What we hope for affects not only ourselves but also others, continuing and spreading outward like a ripple."
+    },
+    {
+      "t": "vimeo",
+      "id": "249473858",
+      "title": "Virtual Temple: Self-Worship",
+      "duration": 103,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "sec",
+      "text": "Ancestor Commemoration Mode"
+    },
+    {
+      "t": "p",
+      "text": "In traditional religion, incense smoke is the medium of communication. In Virtual Temple, animated smoke replaces the incense and is paired with the sound of burning, to help people focus on their worship."
+    },
+    {
+      "t": "vimeo",
+      "id": "249473765",
+      "title": "Virtual Temple: Ancestor Worship",
+      "duration": 103,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/07.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "MAH04270.00_00_07_22.Still002.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/08.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "MAH04270.00_00_18_14.Still003.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/09.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "MAH04270.00_00_33_18.Still004.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/10.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "MAH04270.00_00_58_34.Still005.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/11.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "MAH04270.00_01_41_05.Still006.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/12.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "MAH04270.00_01_42_15.Still007.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/13.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "selfwith-sound.00_00_09_02.Still001.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/14.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "selfwith-sound.00_00_16_23.Still002.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/15.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "selfwith-sound.00_01_19_04.Still005.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/16.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "selfwith-sound.00_01_40_04.Still006.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/17.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "selfwith-sound.00_01_42_04.Still007.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Virtual-Temple/18.jpg",
+      "w": 1600,
+      "h": 900,
+      "file": "selfwith-sound.00_00_34_18.Still003.jpg"
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/Virtual-Temple",
+  "nimg": 18
+}

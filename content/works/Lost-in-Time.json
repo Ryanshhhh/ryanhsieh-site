@@ -1,0 +1,217 @@
+{
+  "order": 16,
+  "slug": "Lost-in-Time",
+  "title": "Lost in Time",
+  "context": "Pratt Institute",
+  "year": "2019",
+  "tags": [
+    "攝影"
+  ],
+  "summary": "Olympus OM-1 拍攝，關於時間與身分。",
+  "color": "#0c0d0a",
+  "cover": "",
+  "vimeo": [],
+  "links": [],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Photography"
+    },
+    {
+      "t": "h",
+      "text": "→Shot on Olympus OM-1"
+    },
+    {
+      "t": "p",
+      "text": "時間是世界上最奇幻的非物質概念。這個概念讓我深深著迷，想花更多時間去研究、了解它。如果我只活在當下這一秒鐘，我會忘記過去、忘記所有寫過的文字，抹除我存在過的每分每秒。\n時間是我存在的證據，也是使我不完美的軌跡。如果這世界不存在時間，我不會知道『我』，並花存在的每一秒問自己『我是誰？』。我們不能改變時間的流動，但我們可以徜徉在時間的長流。\nTime is the most fascinating entity, or non-entity, in the whole wide world. It keeps luring me to chase it and spend more time on it. If I lived only in this second, I would keep forgetting the past, forgetting every word I have written, erasing every hour, every minute and every second I have lived.\nTime is the evidence of my existence and the trace of my imperfection. Without time, I would not know who I am, and would spend every second I live asking myself, “Who am I?” We cannot change the flow of time, but we can get lost in it."
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/01.jpg",
+      "w": 1486,
+      "h": 1194,
+      "file": "Scan-1.jpeg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/02.jpg",
+      "w": 1194,
+      "h": 1486,
+      "file": "Scan-2.jpeg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/03.jpg",
+      "w": 1486,
+      "h": 1194,
+      "file": "Scan-3.jpeg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/04.jpg",
+      "w": 1194,
+      "h": 1486,
+      "file": "Scan-4.jpeg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/05.jpg",
+      "w": 1486,
+      "h": 1194,
+      "file": "Scan-5.jpeg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/06.jpg",
+      "w": 1486,
+      "h": 1194,
+      "file": "Scan-6.jpeg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/07.jpg",
+      "w": 1486,
+      "h": 1194,
+      "file": "Scan-8.jpg"
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/08.jpg",
+      "w": 1600,
+      "h": 1279,
+      "file": "walk_7.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/09.jpg",
+      "w": 1600,
+      "h": 1279,
+      "file": "walk_5.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/10.jpg",
+      "w": 1600,
+      "h": 1279,
+      "file": "walk_6.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/11.jpg",
+      "w": 1600,
+      "h": 1279,
+      "file": "walk_4.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/12.jpg",
+      "w": 1600,
+      "h": 1279,
+      "file": "walk_2.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/13.jpg",
+      "w": 1600,
+      "h": 1279,
+      "file": "walk_1.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/14.jpg",
+      "w": 1600,
+      "h": 1279,
+      "file": "walk_3.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/15.jpg",
+      "w": 1600,
+      "h": 2002,
+      "file": "Scan-16.jpeg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/16.jpg",
+      "w": 1600,
+      "h": 2002,
+      "file": "Scan-14.jpeg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/17.jpg",
+      "w": 1600,
+      "h": 2002,
+      "file": "Scan-15.jpeg"
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/18.jpg",
+      "w": 1600,
+      "h": 793,
+      "file": "handprint_2.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/19.jpg",
+      "w": 1600,
+      "h": 1998,
+      "file": "handprint_3.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/20.jpg",
+      "w": 755,
+      "h": 1640,
+      "file": "handprint_1.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/21.jpg",
+      "w": 1600,
+      "h": 2004,
+      "file": "handprint_4.jpg"
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/22.jpg",
+      "w": 600,
+      "h": 378,
+      "file": "photo_10-web.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/23.jpg",
+      "w": 600,
+      "h": 378,
+      "file": "photo_12web.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/24.jpg",
+      "w": 1513,
+      "h": 2401,
+      "file": "photo_11.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Lost-in-Time/25.jpg",
+      "w": 378,
+      "h": 600,
+      "file": "photo_9web.jpg"
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/Lost-in-Time",
+  "nimg": 26
+}

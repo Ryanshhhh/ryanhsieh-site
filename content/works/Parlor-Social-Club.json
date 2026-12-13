@@ -1,0 +1,91 @@
+{
+  "order": 3,
+  "slug": "Parlor-Social-Club",
+  "title": "Parlor Social Club",
+  "context": "DTE Studio",
+  "year": "2020",
+  "tags": [
+    "網頁設計"
+  ],
+  "summary": "UI / Web Design。Designer: Ryan Hsieh, Adam Delisi；CD: Melissa Jones。",
+  "color": "#01d9a8",
+  "cover": "",
+  "vimeo": [
+    "https://vimeo.com/989272432"
+  ],
+  "links": [],
+  "credits": [
+    {
+      "role": "Studio",
+      "name": "DTE Studio"
+    },
+    {
+      "role": "Designer",
+      "name": "Ryan Hsieh, Adam Delisi"
+    },
+    {
+      "role": "Creative Director",
+      "name": "Melissa Jones"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "assets/gallery/Parlor-Social-Club/Desktop---1.jpg",
+      "cap": "Desktop — 1"
+    },
+    {
+      "src": "assets/gallery/Parlor-Social-Club/Desktop---2.jpg",
+      "cap": "Desktop — 2"
+    },
+    {
+      "src": "assets/gallery/Parlor-Social-Club/Desktop---3.jpg",
+      "cap": "Desktop — 3"
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→UI"
+    },
+    {
+      "t": "h",
+      "text": "→Web Design"
+    },
+    {
+      "t": "p",
+      "text": "Studio: DTE Studio\nDesigner: Ryan Hsieh, Adam Delisi\nCreative Director: Melissa Jones"
+    },
+    {
+      "t": "vimeo",
+      "id": "989272432",
+      "title": "Site Walkthrough",
+      "duration": 39,
+      "w": 960,
+      "h": 540,
+      "poster": true
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Parlor-Social-Club/01.jpg",
+      "w": 1600,
+      "h": 1721,
+      "file": "Desktop---1.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Parlor-Social-Club/02.jpg",
+      "w": 1600,
+      "h": 1793,
+      "file": "Desktop---2.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Parlor-Social-Club/03.jpg",
+      "w": 1600,
+      "h": 5181,
+      "file": "Desktop---3.jpg"
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/Parlor-Social-Club",
+  "nimg": 4
+}
