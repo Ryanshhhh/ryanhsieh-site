@@ -5,6 +5,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      payload:
+        description: Pages CMS context as JSON (from the 重新發布網站 button)
+        required: false
+        type: string
 permissions:
   contents: read
   pages: write

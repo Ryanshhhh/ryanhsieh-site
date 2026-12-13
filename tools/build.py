@@ -40,6 +40,28 @@ def size_of(out, p):
         return None
 
 
+def shrink_images(out, edge=2000):
+    """Uploads straight from a camera or Photoshop can be 5 MB; the published copy is cut to 2000 px on the long side.
+    Only the published copy changes, the original in the repository stays as uploaded."""
+    for root, _, names in os.walk(os.path.join(out, 'assets', 'works')):
+        for n in names:
+            if not n.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
+                continue
+            p = os.path.join(root, n)
+            try:
+                with Image.open(p) as im:
+                    if max(im.size) <= edge:
+                        continue
+                    im.thumbnail((edge, edge), Image.LANCZOS)
+                    fmt = {'.png': 'PNG', '.webp': 'WEBP'}.get(os.path.splitext(n)[1].lower(), 'JPEG')
+                    if fmt == 'JPEG':
+                        im = im.convert('RGB')
+                    im.save(p, fmt, **({'quality': 85, 'optimize': True} if fmt == 'JPEG' else {}))
+                    print('resized', os.path.relpath(p, out))
+            except Exception as e:
+                print('could not resize', n, e)
+
+
 def to_site(out, works):
     data, content = [], {}
     for e in works:
@@ -163,7 +185,7 @@ def _work_body(w, blocks, prev, nxt):
             out.append('<p>%s</p>' % e(b['text']).replace('\n', '<br>'))
         elif t == 'img' and b.get('src'):
             n += 1
-            alt = '%s — %s%d' % (w['title'], sec + ' ' if sec else '', n)
+            alt = b.get('alt') or '%s — %s%d' % (w['title'], sec + ' ' if sec else '', n)
             out.append('<img src="%s" alt="%s" width="%s" height="%s" loading="lazy" style="max-width:100%%;height:auto">'
                        % (e(b['src']), e(alt, quote=True), b.get('w', ''), b.get('h', '')))
         elif t == 'vimeo' and b.get('id'):
@@ -236,6 +258,7 @@ def main(out):
     works = load_works()
     if not works:
         sys.exit('no works in content/works')
+    shrink_images(out)
     data, content = to_site(out, works)
     make_paths(out, data, content)
     print('built', out, 'with', len(works), 'works')

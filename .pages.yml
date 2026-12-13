@@ -11,6 +11,16 @@ settings:
   content:
     merge: true
 
+actions:
+  - name: rebuild
+    label: 重新發布網站
+    icon: Rocket01
+    workflow: deploy.yml
+    confirm:
+      title: 重新發布網站
+      message: 平常存檔就會自動發布，只有網站沒更新時才需要按。大約 1 分鐘完成。
+      button: 發布
+
 content:
   - name: works
     label: 作品
@@ -23,7 +33,7 @@ content:
       label: 新增作品
     view:
       primary: title
-      fields: [order, slug, context, year]
+      fields: [order, title, slug, year]
       sort: [order, title, year]
       search: [title, slug, summary]
       default:
@@ -105,9 +115,9 @@ content:
             fields:
               - { name: text, label: 標題, type: string }
           - name: h
-            label: 小標
+            label: 標籤列
             fields:
-              - { name: text, label: 文字, type: text }
+              - { name: text, label: 標籤, type: text, description: "會顯示成可點的分類標籤（不是標題），例如 Motion & Video。多個標籤用換行或逗號分開。要標題請用「子專案標題」。" }
           - name: p
             label: 段落
             fields:
@@ -116,6 +126,7 @@ content:
             label: 圖片
             fields:
               - { name: src, label: 圖片, type: image }
+              - { name: alt, label: 圖片說明, type: string, description: 給 Google 圖片搜尋和讀屏軟體用，例如「TYPE 系列 lookbook 封面」。沒填會用「作品名，圖 N」。 }
               - { name: w, type: number, hidden: true }
               - { name: h, type: number, hidden: true }
               - { name: file, type: string, hidden: true }
