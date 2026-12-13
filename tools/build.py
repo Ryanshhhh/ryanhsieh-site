@@ -13,7 +13,8 @@ import os, sys, json, re, html, shutil, datetime, glob
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP_TOP = {'.git', '.github', 'content', 'tools', '_site', '.pages.yml', 'README.md'}
+SKIP_TOP = {'.git', '.github', 'content', 'tools', '_site', '.pages.yml', 'README.md', '.gitignore', '要刪除的檔案.txt'}
+JUNK = {'.DS_Store', 'Thumbs.db'}
 
 
 def rel(p):
@@ -254,7 +255,12 @@ def main(out):
         if n in SKIP_TOP:
             continue
         s, d = os.path.join(ROOT, n), os.path.join(out, n)
-        (shutil.copytree if os.path.isdir(s) else shutil.copy2)(s, d)
+        if n in JUNK:
+            continue
+        if os.path.isdir(s):
+            shutil.copytree(s, d, ignore=shutil.ignore_patterns(*JUNK))
+        else:
+            shutil.copy2(s, d)
     works = load_works()
     if not works:
         sys.exit('no works in content/works')

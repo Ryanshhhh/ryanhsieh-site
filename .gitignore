@@ -1,0 +1,5 @@
+.DS_Store
+Thumbs.db
+_site/
+__pycache__/
+要刪除的檔案.txt
