@@ -137,6 +137,7 @@ content:
               - { name: title, label: 課名, type: string }
               - { name: sub, label: 講師, type: string }
               - { name: href, label: 課程頁網址, type: string }
+              - { name: color, label: 曲目色, type: string, description: 曲目表播放中那列的底色，例如 #913509。 }
               - { name: alt, label: 圖片說明, type: string }
               - { name: w, type: number, hidden: true }
               - { name: h, type: number, hidden: true }

@@ -37,7 +37,8 @@
       "href": "https://sat.cool/course/115",
       "alt": "債券入門全攻略｜郭雅芸（辣媽 Shania） 課程主視覺",
       "w": 1744,
-      "h": 960
+      "h": 960,
+      "color": "#6a4534"
     },
     {
       "t": "kv",
@@ -47,7 +48,8 @@
       "href": "https://sat.cool/course/139",
       "alt": "居家水電全攻略｜水電媽媽 黃筠 課程主視覺",
       "w": 1817,
-      "h": 1000
+      "h": 1000,
+      "color": "#913509"
     },
     {
       "t": "kv",
@@ -57,7 +59,8 @@
       "href": "https://sat.cool/course/148",
       "alt": "營養師的穩糖生活計畫｜Sunny 黃君聖 課程主視覺",
       "w": 1744,
-      "h": 960
+      "h": 960,
+      "color": "#215c51"
     },
     {
       "t": "kv",
@@ -67,7 +70,8 @@
       "href": "https://sat.cool/course/160",
       "alt": "零基礎學 3D｜查克 課程主視覺",
       "w": 1817,
-      "h": 1000
+      "h": 1000,
+      "color": "#62b3f3"
     },
     {
       "t": "kv",
@@ -77,7 +81,8 @@
       "href": "https://sat.cool/course/170",
       "alt": "企業財稅必修課｜陳衍任 課程主視覺",
       "w": 1817,
-      "h": 1000
+      "h": 1000,
+      "color": "#355185"
     },
     {
       "t": "kv",
@@ -87,7 +92,8 @@
       "href": "https://sat.cool/course/180",
       "alt": "租金獲利學｜李婕絲 課程主視覺",
       "w": 1817,
-      "h": 1000
+      "h": 1000,
+      "color": "#a38e73"
     },
     {
       "t": "kv",
@@ -97,19 +103,20 @@
       "href": "https://sat.cool/course/216",
       "alt": "名醫的抗發炎體質調節術｜陳君琳 課程主視覺",
       "w": 1817,
-      "h": 995
+      "h": 995,
+      "color": "#dfd361"
     },
     {
       "t": "p",
       "text": "課程頁是一長串說明模組：痛點、架構圖、課表、學員成效。下面從每門課各挑一張，有些在原頁面是動態圖。\nEach course page is a long scroll of explanatory modules: pain points, diagrams, curriculum and results. Below is one module from each course; some of them are animated on the original page."
     },
     {
-      "t": "video",
-      "src": "assets/works/Sat-Knowledge/m-01.mp4",
-      "poster": "assets/works/Sat-Knowledge/m-01.jpg",
-      "w": 1400,
-      "h": 1670,
-      "file": "m-01.mp4"
+      "t": "img",
+      "src": "assets/works/Sat-Knowledge/m-01.jpg",
+      "alt": "債券入門全攻略 課程頁模組",
+      "w": 1000,
+      "h": 1078,
+      "file": "m-01.jpg"
     },
     {
       "t": "img",
@@ -148,16 +155,44 @@
       "src": "assets/works/Sat-Knowledge/m-06.jpg",
       "alt": "租金獲利學 課程頁模組",
       "w": 1000,
-      "h": 802,
+      "h": 1000,
       "file": "m-06.jpg"
     },
     {
-      "t": "video",
-      "src": "assets/works/Sat-Knowledge/m-07.mp4",
-      "poster": "assets/works/Sat-Knowledge/m-07.jpg",
-      "w": 1400,
-      "h": 1686,
-      "file": "m-07.mp4"
+      "t": "img",
+      "src": "assets/works/Sat-Knowledge/m-07.jpg",
+      "alt": "名醫的抗發炎體質調節術 課程頁模組",
+      "w": 1000,
+      "h": 963,
+      "file": "m-07.jpg"
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "sec",
+      "text": "Bonus Track：AI 工具"
+    },
+    {
+      "t": "h",
+      "text": "→AI Tool\n→Design System"
+    },
+    {
+      "t": "p",
+      "text": "為了讓主視覺提案更快、也更有依據，我和 Claude 協作，把團隊累積的主視覺整理成幾個 AI 工具。\nTo make key-visual proposals faster and better grounded, I worked with Claude to turn the team’s body of key visuals into a set of AI tools."
+    },
+    {
+      "t": "p",
+      "text": "主視覺 Library：已上架課程的主視覺資料庫。每張依主色、輔色、強調色、主體、場景、密度等欄位歸檔在 Google 試算表，可以用色相條碼、年份、分類篩選，點開會列出相似的主視覺；分析頁統計各年份的主色與最常見的構圖組合，開新課前先看哪些色相和構圖已經用很多。\nKey Visual Library: a database of every published course visual. Each one is logged in a Google Sheet by primary, secondary and accent colour, subject, setting and density, and can be filtered by a hue barcode, year or category, with similar visuals suggested for each. An analysis view charts the main colours by year and the most common compositions, so a new course can avoid what has already been used a lot."
+    },
+    {
+      "t": "p",
+      "text": "主視覺分析歸檔：上傳主視覺或貼上課程頁，依同一套欄位分析後寫進 Library。\n視覺發想器：輸入新課程，分析課程與講師，提出核心概念、三個視覺方向、配色、參考圖關鍵詞與棚拍企劃。\nVisual Analysis: upload a key visual or paste a course page, and it is analysed with the same fields and added to the Library.\nIdea Generator: enter a new course, and it studies the course and the instructor, then proposes a core concept, three visual directions, palettes, reference keywords and a shoot plan."
+    },
+    {
+      "t": "link",
+      "href": "https://claude.ai/artifact/QetHKWYxA4BKTa6XSpTyi9",
+      "text": "→開啟主視覺 Library"
     }
   ]
 }
