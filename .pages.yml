@@ -130,6 +130,27 @@ content:
               - { name: w, type: number, hidden: true }
               - { name: h, type: number, hidden: true }
               - { name: file, type: string, hidden: true }
+          - name: kv
+            label: 主視覺疊卡
+            fields:
+              - { name: src, label: 主視覺, type: image, description: 連續放的主視覺會疊成一疊，可以點或拖曳翻下一張。 }
+              - { name: title, label: 課名, type: string }
+              - { name: sub, label: 講師, type: string }
+              - { name: href, label: 課程頁網址, type: string }
+              - { name: color, label: 曲目色, type: string, description: 播放器光暈與播放清單的顏色，例如 #913509。 }
+              - { name: alt, label: 圖片說明, type: string }
+              - name: pages
+                label: 課程頁模組（拼貼）
+                description: 播放到這門課時，播放器下方拼出這幾張，建議 6 張。
+                type: object
+                list: true
+                fields:
+                  - { name: src, label: 圖片, type: image }
+                  - { name: alt, label: 圖片說明, type: string }
+                  - { name: w, type: number, hidden: true }
+                  - { name: h, type: number, hidden: true }
+              - { name: w, type: number, hidden: true }
+              - { name: h, type: number, hidden: true }
           - name: vimeo
             label: Vimeo 影片
             fields:

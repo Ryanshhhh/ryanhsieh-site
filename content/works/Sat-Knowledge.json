@@ -1,0 +1,430 @@
+{
+  "order": 1,
+  "slug": "Sat-Knowledge",
+  "title": "知識衛星 Sat. Knowledge",
+  "context": "職務作品",
+  "year": "2024–2026",
+  "tags": [
+    "平面設計",
+    "網頁設計"
+  ],
+  "summary": "線上課程平台的課程主視覺與課程頁，收錄 7 門課。",
+  "color": "#005cff",
+  "cover": "",
+  "vimeo": [],
+  "links": [
+    {
+      "text": "sat.cool",
+      "href": "https://sat.cool/"
+    }
+  ],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Key Visual\n→Landing Page"
+    },
+    {
+      "t": "p",
+      "text": "在知識衛星擔任設計師，負責線上課程的主視覺與課程頁。這裡收錄 7 門課，從債券理財、居家水電、營養、3D 建模到功能醫學，主題跨度很大；每門課都從講師的個性與課程內容出發，發展出各自的色調、字體與場景，同時維持平台一致的品牌識別。\nAs a designer at Sat. Knowledge, I create the key visuals and course pages for its online courses. These seven courses range from bond investing and home repair to nutrition, 3D modelling and functional medicine. Each visual starts from the instructor’s personality and the course content to find its own palette, type and setting, while staying within the platform’s brand identity."
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-01.jpg",
+      "title": "債券入門全攻略",
+      "sub": "郭雅芸（辣媽 Shania）",
+      "href": "https://sat.cool/course/115",
+      "alt": "債券入門全攻略｜郭雅芸（辣媽 Shania） 課程主視覺",
+      "w": 1744,
+      "h": 960,
+      "color": "#6a4534",
+      "pages": [
+        {
+          "src": "assets/works/Sat-Knowledge/p-115-1.jpg",
+          "w": 1000,
+          "h": 917,
+          "alt": "債券入門全攻略 課程頁模組 1"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-115-2.jpg",
+          "w": 1000,
+          "h": 940,
+          "alt": "債券入門全攻略 課程頁模組 2"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-115-3.jpg",
+          "w": 1000,
+          "h": 1193,
+          "alt": "債券入門全攻略 課程頁模組 3"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-115-4.jpg",
+          "w": 1000,
+          "h": 1078,
+          "alt": "債券入門全攻略 課程頁模組 4"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-115-5.jpg",
+          "w": 1000,
+          "h": 849,
+          "alt": "債券入門全攻略 課程頁模組 5"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-115-6.jpg",
+          "w": 1000,
+          "h": 688,
+          "alt": "債券入門全攻略 課程頁模組 6"
+        }
+      ]
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-02.jpg",
+      "title": "居家水電全攻略",
+      "sub": "水電媽媽 黃筠",
+      "href": "https://sat.cool/course/139",
+      "alt": "居家水電全攻略｜水電媽媽 黃筠 課程主視覺",
+      "w": 1817,
+      "h": 1000,
+      "color": "#913509",
+      "pages": [
+        {
+          "src": "assets/works/Sat-Knowledge/p-139-1.jpg",
+          "w": 1000,
+          "h": 573,
+          "alt": "居家水電全攻略 課程頁模組 1"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-139-2.jpg",
+          "w": 1000,
+          "h": 1000,
+          "alt": "居家水電全攻略 課程頁模組 2"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-139-3.jpg",
+          "w": 1000,
+          "h": 1319,
+          "alt": "居家水電全攻略 課程頁模組 3"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-139-4.jpg",
+          "w": 1000,
+          "h": 1000,
+          "alt": "居家水電全攻略 課程頁模組 4"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-139-5.jpg",
+          "w": 1000,
+          "h": 1000,
+          "alt": "居家水電全攻略 課程頁模組 5"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-139-6.jpg",
+          "w": 1000,
+          "h": 1000,
+          "alt": "居家水電全攻略 課程頁模組 6"
+        }
+      ]
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-03.jpg",
+      "title": "營養師的穩糖生活計畫",
+      "sub": "Sunny 黃君聖",
+      "href": "https://sat.cool/course/148",
+      "alt": "營養師的穩糖生活計畫｜Sunny 黃君聖 課程主視覺",
+      "w": 1744,
+      "h": 960,
+      "color": "#215c51",
+      "pages": [
+        {
+          "src": "assets/works/Sat-Knowledge/p-148-1.jpg",
+          "w": 1000,
+          "h": 1067,
+          "alt": "營養師的穩糖生活計畫 課程頁模組 1"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-148-2.jpg",
+          "w": 1000,
+          "h": 1000,
+          "alt": "營養師的穩糖生活計畫 課程頁模組 2"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-148-3.jpg",
+          "w": 1000,
+          "h": 1399,
+          "alt": "營養師的穩糖生活計畫 課程頁模組 3"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-148-4.jpg",
+          "w": 1000,
+          "h": 1001,
+          "alt": "營養師的穩糖生活計畫 課程頁模組 4"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-148-5.jpg",
+          "w": 1000,
+          "h": 940,
+          "alt": "營養師的穩糖生活計畫 課程頁模組 5"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-148-6.jpg",
+          "w": 1000,
+          "h": 1000,
+          "alt": "營養師的穩糖生活計畫 課程頁模組 6"
+        }
+      ]
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-04.jpg",
+      "title": "零基礎學 3D",
+      "sub": "查克",
+      "href": "https://sat.cool/course/160",
+      "alt": "零基礎學 3D｜查克 課程主視覺",
+      "w": 1817,
+      "h": 1000,
+      "color": "#62b3f3",
+      "pages": [
+        {
+          "src": "assets/works/Sat-Knowledge/p-160-1.jpg",
+          "w": 1000,
+          "h": 596,
+          "alt": "零基礎學 3D 課程頁模組 1"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-160-2.jpg",
+          "w": 1000,
+          "h": 1000,
+          "alt": "零基礎學 3D 課程頁模組 2"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-160-3.jpg",
+          "w": 1000,
+          "h": 917,
+          "alt": "零基礎學 3D 課程頁模組 3"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-160-4.jpg",
+          "w": 1000,
+          "h": 1000,
+          "alt": "零基礎學 3D 課程頁模組 4"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-160-5.jpg",
+          "w": 1000,
+          "h": 1146,
+          "alt": "零基礎學 3D 課程頁模組 5"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-160-6.jpg",
+          "w": 1000,
+          "h": 458,
+          "alt": "零基礎學 3D 課程頁模組 6"
+        }
+      ]
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-05.jpg",
+      "title": "企業財稅必修課",
+      "sub": "陳衍任",
+      "href": "https://sat.cool/course/170",
+      "alt": "企業財稅必修課｜陳衍任 課程主視覺",
+      "w": 1817,
+      "h": 1000,
+      "color": "#355185",
+      "pages": [
+        {
+          "src": "assets/works/Sat-Knowledge/p-170-1.jpg",
+          "w": 1000,
+          "h": 722,
+          "alt": "企業財稅必修課 課程頁模組 1"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-170-2.jpg",
+          "w": 1000,
+          "h": 860,
+          "alt": "企業財稅必修課 課程頁模組 2"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-170-3.jpg",
+          "w": 1000,
+          "h": 1000,
+          "alt": "企業財稅必修課 課程頁模組 3"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-170-4.jpg",
+          "w": 1000,
+          "h": 791,
+          "alt": "企業財稅必修課 課程頁模組 4"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-170-5.jpg",
+          "w": 1000,
+          "h": 940,
+          "alt": "企業財稅必修課 課程頁模組 5"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-170-6.jpg",
+          "w": 1000,
+          "h": 1010,
+          "alt": "企業財稅必修課 課程頁模組 6"
+        }
+      ]
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-06.jpg",
+      "title": "租金獲利學",
+      "sub": "李婕絲",
+      "href": "https://sat.cool/course/180",
+      "alt": "租金獲利學｜李婕絲 課程主視覺",
+      "w": 1817,
+      "h": 1000,
+      "color": "#a38e73",
+      "pages": [
+        {
+          "src": "assets/works/Sat-Knowledge/p-180-1.jpg",
+          "w": 1000,
+          "h": 1020,
+          "alt": "租金獲利學 課程頁模組 1"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-180-2.jpg",
+          "w": 1000,
+          "h": 779,
+          "alt": "租金獲利學 課程頁模組 2"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-180-3.jpg",
+          "w": 1000,
+          "h": 871,
+          "alt": "租金獲利學 課程頁模組 3"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-180-4.jpg",
+          "w": 1000,
+          "h": 644,
+          "alt": "租金獲利學 課程頁模組 4"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-180-5.jpg",
+          "w": 1000,
+          "h": 802,
+          "alt": "租金獲利學 課程頁模組 5"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-180-6.jpg",
+          "w": 1000,
+          "h": 1000,
+          "alt": "租金獲利學 課程頁模組 6"
+        }
+      ]
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-07.jpg",
+      "title": "名醫的抗發炎體質調節術",
+      "sub": "陳君琳",
+      "href": "https://sat.cool/course/216",
+      "alt": "名醫的抗發炎體質調節術｜陳君琳 課程主視覺",
+      "w": 1817,
+      "h": 995,
+      "color": "#dfd361",
+      "pages": [
+        {
+          "src": "assets/works/Sat-Knowledge/p-216-1.jpg",
+          "w": 1000,
+          "h": 711,
+          "alt": "名醫的抗發炎體質調節術 課程頁模組 1"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-216-2.jpg",
+          "w": 1000,
+          "h": 1043,
+          "alt": "名醫的抗發炎體質調節術 課程頁模組 2"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-216-3.jpg",
+          "w": 1000,
+          "h": 837,
+          "alt": "名醫的抗發炎體質調節術 課程頁模組 3"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-216-4.jpg",
+          "w": 1000,
+          "h": 963,
+          "alt": "名醫的抗發炎體質調節術 課程頁模組 4"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-216-5.jpg",
+          "w": 1000,
+          "h": 1101,
+          "alt": "名醫的抗發炎體質調節術 課程頁模組 5"
+        },
+        {
+          "src": "assets/works/Sat-Knowledge/p-216-6.jpg",
+          "w": 1000,
+          "h": 917,
+          "alt": "名醫的抗發炎體質調節術 課程頁模組 6"
+        }
+      ]
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "sec",
+      "text": "Bonus Track：AI 工具"
+    },
+    {
+      "t": "h",
+      "text": "→AI Tool\n→Design System"
+    },
+    {
+      "t": "p",
+      "text": "為了讓主視覺提案更快、也更有依據，我和 Claude 協作，把團隊累積的 184 張主視覺（2021–2026）整理成主視覺 Library。每張都依主色、輔色、強調色、主體類型、場景類型、密度、文字安全區、視覺系統歸檔在 Google 試算表，網頁即時讀取這份表。\nTo make key-visual proposals faster and better grounded, I worked with Claude to turn the team’s 184 published key visuals (2021–2026) into the Key Visual Library. Each one is logged in a Google Sheet with the same fields: primary, secondary and accent colour, subject type, scene type, density, text safe zone and visual system, and the page reads that sheet live."
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Sat-Knowledge/ai-01.jpg",
+      "w": 1920,
+      "h": 1200,
+      "alt": "主視覺 Library 縮圖牆：184 張主視覺與主色條碼"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Sat-Knowledge/ai-02.jpg",
+      "w": 1920,
+      "h": 1200,
+      "alt": "主視覺 Library 篩選：只看用到藍色的 72 張"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Sat-Knowledge/ai-03.jpg",
+      "w": 1920,
+      "h": 1200,
+      "alt": "主視覺 Library 單張分析：抗發炎體質調節術的色票與欄位"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Sat-Knowledge/ai-04.jpg",
+      "w": 1920,
+      "h": 1200,
+      "alt": "主視覺 Library 分析頁：主色比例與最常見組合"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Sat-Knowledge/ai-05.jpg",
+      "w": 1920,
+      "h": 1200,
+      "alt": "主視覺 Library 分析頁：各年份主色條碼與分類 × 色相"
+    },
+    {
+      "t": "p",
+      "text": "主視覺分析歸檔：上傳主視覺或貼上課程頁，依同一套欄位分析後寫進 Library。\n視覺發想器：輸入新課程，分析課程與講師，提出核心概念、三個視覺方向、配色、參考圖關鍵詞與棚拍企劃。\nVisual Analysis: upload a key visual or paste a course page, and it is analysed with the same fields and added to the Library.\nIdea Generator: enter a new course, and it studies the course and the instructor, then proposes a core concept, three visual directions, palettes, reference keywords and a shoot plan."
+    }
+  ]
+}

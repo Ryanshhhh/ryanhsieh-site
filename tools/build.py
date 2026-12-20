@@ -72,10 +72,17 @@ def to_site(out, works):
             for k in ('src', 'poster'):
                 if isinstance(b.get(k), str):
                     b[k] = rel(b[k])
-            if b.get('t') in ('img', 'video') and not (b.get('w') and b.get('h')):
+            if b.get('t') in ('img', 'video', 'kv') and not (b.get('w') and b.get('h')):
                 wh = size_of(out, b.get('poster') if b.get('t') == 'video' else b.get('src'))
                 if wh:
                     b['w'], b['h'] = wh
+            for q in b.get('pages') or []:
+                if isinstance(q, dict) and isinstance(q.get('src'), str):
+                    q['src'] = rel(q['src'])
+                    if not (q.get('w') and q.get('h')):
+                        wh = size_of(out, q['src'])
+                        if wh:
+                            q['w'], q['h'] = wh
             blocks.append(b)
         content[e['slug']] = blocks
         w = {'slug': e['slug'], 'title': e.get('title', e['slug']), 'context': e.get('context', ''),
