@@ -1,9 +1,8 @@
-ryanhsieh-site 更新包 v83（接在 v82 之後）
+ryanhsieh-site 更新包 v84（接在 v83 之後；v83 還沒推也沒關係，這包已包含 v83）
 
 內容
-- index.html：BUILD 改 83
-- work.html：Masthead 頁段落改成「整個詞不斷行」，不會再出現「印／象」「架／構」這種一個詞被拆到兩行的情況
+- index.html：BUILD 改 84
+- work.html：Masthead 專案簡介／挑戰／目標加英文段落；Parlor 的 Overview 改成跟 Masthead 一樣的細線列版型，也加上整詞不斷行
 
 套用方式
-把兩個檔案拖進 repo 根目錄，問要不要取代時選「取代」（這包只有檔案，沒有資料夾）。
-用 GitHub Desktop commit、push。
+兩個檔案拖進 repo 根目錄，選「取代」。用 GitHub Desktop commit、push。
