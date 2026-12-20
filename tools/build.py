@@ -72,7 +72,7 @@ def to_site(out, works):
             for k in ('src', 'poster'):
                 if isinstance(b.get(k), str):
                     b[k] = rel(b[k])
-            if b.get('t') in ('img', 'video') and not (b.get('w') and b.get('h')):
+            if b.get('t') in ('img', 'video', 'kv') and not (b.get('w') and b.get('h')):
                 wh = size_of(out, b.get('poster') if b.get('t') == 'video' else b.get('src'))
                 if wh:
                     b['w'], b['h'] = wh

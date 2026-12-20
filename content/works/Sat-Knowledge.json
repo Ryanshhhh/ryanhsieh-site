@@ -1,0 +1,163 @@
+{
+  "order": 1,
+  "slug": "Sat-Knowledge",
+  "title": "知識衛星 Sat. Knowledge",
+  "context": "職務作品",
+  "year": "2024–2026",
+  "tags": [
+    "平面設計",
+    "網頁設計"
+  ],
+  "summary": "線上課程平台的課程主視覺與課程頁，收錄 7 門課。",
+  "color": "#005cff",
+  "cover": "",
+  "vimeo": [],
+  "links": [
+    {
+      "text": "sat.cool",
+      "href": "https://sat.cool/"
+    }
+  ],
+  "credits": [],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→Key Visual\n→Landing Page"
+    },
+    {
+      "t": "p",
+      "text": "在知識衛星擔任設計師，負責線上課程的主視覺與課程頁。這裡收錄 7 門課，從債券理財、居家水電、營養、3D 建模到功能醫學，主題跨度很大；每門課都從講師的個性與課程內容出發，發展出各自的色調、字體與場景，同時維持平台一致的品牌識別。\nAs a designer at Sat. Knowledge, I create the key visuals and course pages for its online courses. These seven courses range from bond investing and home repair to nutrition, 3D modelling and functional medicine. Each visual starts from the instructor’s personality and the course content to find its own palette, type and setting, while staying within the platform’s brand identity."
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-01.jpg",
+      "title": "債券入門全攻略",
+      "sub": "郭雅芸（辣媽 Shania）",
+      "href": "https://sat.cool/course/115",
+      "alt": "債券入門全攻略｜郭雅芸（辣媽 Shania） 課程主視覺",
+      "w": 1744,
+      "h": 960
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-02.jpg",
+      "title": "居家水電全攻略",
+      "sub": "水電媽媽 黃筠",
+      "href": "https://sat.cool/course/139",
+      "alt": "居家水電全攻略｜水電媽媽 黃筠 課程主視覺",
+      "w": 1817,
+      "h": 1000
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-03.jpg",
+      "title": "營養師的穩糖生活計畫",
+      "sub": "Sunny 黃君聖",
+      "href": "https://sat.cool/course/148",
+      "alt": "營養師的穩糖生活計畫｜Sunny 黃君聖 課程主視覺",
+      "w": 1744,
+      "h": 960
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-04.jpg",
+      "title": "零基礎學 3D",
+      "sub": "查克",
+      "href": "https://sat.cool/course/160",
+      "alt": "零基礎學 3D｜查克 課程主視覺",
+      "w": 1817,
+      "h": 1000
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-05.jpg",
+      "title": "企業財稅必修課",
+      "sub": "陳衍任",
+      "href": "https://sat.cool/course/170",
+      "alt": "企業財稅必修課｜陳衍任 課程主視覺",
+      "w": 1817,
+      "h": 1000
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-06.jpg",
+      "title": "租金獲利學",
+      "sub": "李婕絲",
+      "href": "https://sat.cool/course/180",
+      "alt": "租金獲利學｜李婕絲 課程主視覺",
+      "w": 1817,
+      "h": 1000
+    },
+    {
+      "t": "kv",
+      "src": "assets/works/Sat-Knowledge/kv-07.jpg",
+      "title": "名醫的抗發炎體質調節術",
+      "sub": "陳君琳",
+      "href": "https://sat.cool/course/216",
+      "alt": "名醫的抗發炎體質調節術｜陳君琳 課程主視覺",
+      "w": 1817,
+      "h": 995
+    },
+    {
+      "t": "p",
+      "text": "課程頁是一長串說明模組：痛點、架構圖、課表、學員成效。下面從每門課各挑一張，有些在原頁面是動態圖。\nEach course page is a long scroll of explanatory modules: pain points, diagrams, curriculum and results. Below is one module from each course; some of them are animated on the original page."
+    },
+    {
+      "t": "video",
+      "src": "assets/works/Sat-Knowledge/m-01.mp4",
+      "poster": "assets/works/Sat-Knowledge/m-01.jpg",
+      "w": 1400,
+      "h": 1670,
+      "file": "m-01.mp4"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Sat-Knowledge/m-02.jpg",
+      "alt": "居家水電全攻略 課程頁模組",
+      "w": 1400,
+      "h": 1400,
+      "file": "m-02.jpg"
+    },
+    {
+      "t": "video",
+      "src": "assets/works/Sat-Knowledge/m-03.mp4",
+      "poster": "assets/works/Sat-Knowledge/m-03.jpg",
+      "w": 1400,
+      "h": 1400,
+      "file": "m-03.mp4"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Sat-Knowledge/m-04.jpg",
+      "alt": "零基礎學 3D 課程頁模組",
+      "w": 1400,
+      "h": 1400,
+      "file": "m-04.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Sat-Knowledge/m-05.jpg",
+      "alt": "企業財稅必修課 課程頁模組",
+      "w": 1400,
+      "h": 1400,
+      "file": "m-05.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/Sat-Knowledge/m-06.jpg",
+      "alt": "租金獲利學 課程頁模組",
+      "w": 1000,
+      "h": 802,
+      "file": "m-06.jpg"
+    },
+    {
+      "t": "video",
+      "src": "assets/works/Sat-Knowledge/m-07.mp4",
+      "poster": "assets/works/Sat-Knowledge/m-07.jpg",
+      "w": 1400,
+      "h": 1686,
+      "file": "m-07.mp4"
+    }
+  ]
+}
