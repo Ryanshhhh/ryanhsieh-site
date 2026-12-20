@@ -67,7 +67,7 @@ content:
         type: select
         options:
           multiple: true
-          values: [動態影像, 平面設計, 網頁設計]
+          values: [動態影像, 平面設計, 網頁設計, AI 網站]
       - name: summary
         label: 一句話說明
         type: text

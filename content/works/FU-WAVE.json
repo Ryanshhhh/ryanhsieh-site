@@ -1,0 +1,183 @@
+{
+  "order": 0,
+  "slug": "FU-WAVE",
+  "title": "福波 FU-WAVE",
+  "context": "個人實驗",
+  "year": "2026",
+  "tags": [
+    "AI 網站"
+  ],
+  "summary": "線上求籤網站：在霓虹宮廟擲筊抽六十甲子籤，或在光的教堂洗牌翻經文卡，與 Claude 協作完成。",
+  "color": "#f33c95",
+  "cover": "",
+  "vimeo": [],
+  "links": [
+    {
+      "text": "fuwave.ryanhsieh.xyz",
+      "href": "https://fuwave.ryanhsieh.xyz/"
+    }
+  ],
+  "credits": [
+    {
+      "role": "Design & Development",
+      "name": "Ryan Hsieh"
+    },
+    {
+      "role": "AI Collaboration",
+      "name": "Claude"
+    }
+  ],
+  "gallery": [],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "→AI Web Design"
+    },
+    {
+      "t": "h",
+      "text": "→3D Scene"
+    },
+    {
+      "t": "h",
+      "text": "→Interaction Design"
+    },
+    {
+      "t": "p",
+      "text": "「福波 FU-WAVE」是一個線上求籤網站，起點是年底對工作方向的迷惘。抽過塔羅、也到廟裡求籤之後發現，牌與籤都不會替人做決定，它們更像一面鏡子，映照出心裡早已在想的事。專案因此把求神問卜重新定義為一段讓人停下來、好好問自己一個問題的儀式，不專屬於任何宗教。\nFU-WAVE is an online fortune-drawing site that grew out of year-end uncertainty about the direction of work. After trying tarot cards and temple fortune sticks, it became clear that neither makes the decision for you; they work more like a mirror, reflecting what you were already thinking. The project reframes divination as a ritual for pausing to ask yourself one honest question, one that belongs to no single religion."
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/01.jpg",
+      "alt": "入口：夜裡湖面上的兩扇光門，向煙問與向光問",
+      "w": 2000,
+      "h": 1250,
+      "file": "01.jpg"
+    },
+    {
+      "t": "p",
+      "text": "入口是夜裡湖面上的兩扇光門。「向煙問」走進霓虹宮廟，依序默念、擲筊請示、搖籤筒、再擲筊確認，抽出六十甲子籤，籤詩改寫成現代詩；「向光問」走進光的教堂，選擇主題、親手洗牌三次，再攤開牌憑直覺抽一張，翻開經文卡。兩條路線都保留真實儀式的節奏與等待，結果可以複製籤詩，或下載成卡片保存與分享。\nThe entrance is two doors of light on a night lake. Ask the Smoke leads into a neon temple: silently state your question, cast the moon blocks for permission, shake the fortune cylinder, then cast again to confirm, drawing one of the sixty Jiazi fortunes, each rewritten as a modern poem. Ask the Light leads into a church of light: choose a theme, shuffle the deck by hand three times, spread the cards and pick one by instinct to reveal a scripture card. Both paths keep the pace and pauses of the real rituals, and every result can be copied or downloaded as a card to keep and share."
+    },
+    {
+      "t": "sec",
+      "text": "向煙問 Ask the Smoke"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/02.jpg",
+      "alt": "向煙問：3D 霓虹宮廟",
+      "w": 2000,
+      "h": 1250,
+      "file": "02.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/03.jpg",
+      "alt": "宮廟流程：擲筊請示",
+      "w": 2000,
+      "h": 1250,
+      "file": "03.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/04.jpg",
+      "alt": "宮廟流程：聖筊，神明願意回答",
+      "w": 2000,
+      "h": 1250,
+      "file": "04.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/05.jpg",
+      "alt": "宮廟流程：搖籤筒掉出一支籤",
+      "w": 2000,
+      "h": 1250,
+      "file": "05.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/06.jpg",
+      "alt": "宮廟結果：六十甲子籤卡",
+      "w": 2000,
+      "h": 1250,
+      "file": "06.jpg"
+    },
+    {
+      "t": "sec",
+      "text": "向光問 Ask the Light"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/07.jpg",
+      "alt": "向光問：光的教堂",
+      "w": 2000,
+      "h": 1250,
+      "file": "07.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/08.jpg",
+      "alt": "教堂流程：選擇主題",
+      "w": 2000,
+      "h": 1250,
+      "file": "08.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/09.jpg",
+      "alt": "教堂流程：親手洗牌",
+      "w": 2000,
+      "h": 1250,
+      "file": "09.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/10.jpg",
+      "alt": "教堂流程：攤牌憑直覺抽一張",
+      "w": 2000,
+      "h": 1250,
+      "file": "10.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/11.jpg",
+      "alt": "教堂流程：抽出一張牌",
+      "w": 2000,
+      "h": 1250,
+      "file": "11.jpg"
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/12.jpg",
+      "alt": "教堂結果：經文卡",
+      "w": 2000,
+      "h": 1250,
+      "file": "12.jpg"
+    },
+    {
+      "t": "p",
+      "text": "視覺以 Cyberpunk 為基調：霓虹、鉻金屬與夜間湖面倒影。色彩限定熱粉、亮粉、電藍、酒紅、米白與金，不引入其他霓虹色。宮廟與教堂以 Blender 腳本建模，透過 three.js 即時渲染，可以拖曳轉看、點水面起漣漪。籤卡以分段環與雙框構成，五種籤等各有兩套配色；經文卡取材彩繪玻璃，依主題共十套配色。\nThe visual language is cyberpunk: neon, chrome and reflections on a night lake. The palette is limited to hot pink, light pink, electric blue, wine, cream and gold, with no other neon hues. The temple and church were modeled with Blender scripts and render in real time with three.js; visitors can drag to look around and tap the water to make ripples. Fortune cards are built from segmented rings and a double frame, with two colorways for each of the five fortune levels; scripture cards draw on stained glass, in ten colorways that change with the theme."
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/13.jpg",
+      "alt": "籤卡與經文卡設計",
+      "w": 2000,
+      "h": 1250,
+      "file": "13.jpg"
+    },
+    {
+      "t": "p",
+      "text": "全站與 Claude 協作完成，從概念、3D 場景腳本到前端程式，都在與 AI 的對話中反覆迭代。上線前將模型以 meshopt 壓縮（3.8 MB → 1.8 MB），並依手機效能自動調整畫質，讓 3D 場景在行動裝置上也能流暢瀏覽。\nThe whole site was built in collaboration with Claude, iterating through conversation from concept and 3D scene scripts to front-end code. Before launch, the models were compressed with meshopt (3.8 MB → 1.8 MB), and rendering quality adapts to each phone's performance so the 3D scenes run smoothly on mobile."
+    },
+    {
+      "t": "img",
+      "src": "assets/works/FU-WAVE/14.jpg",
+      "alt": "手機版：入口、宮廟與教堂",
+      "w": 2000,
+      "h": 1250,
+      "file": "14.jpg"
+    }
+  ],
+  "source": "https://ryanhsieh.xyz/FU-WAVE",
+  "nimg": 14
+}
