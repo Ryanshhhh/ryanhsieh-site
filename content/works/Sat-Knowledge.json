@@ -389,15 +389,7 @@
     },
     {
       "t": "p",
-      "text": "為了讓主視覺提案更快、也更有依據，我和 Claude 協作，把團隊累積的主視覺整理成幾個 AI 工具。\nTo make key-visual proposals faster and better grounded, I worked with Claude to turn the team’s body of key visuals into a set of AI tools."
-    },
-    {
-      "t": "p",
-      "text": "主視覺 Library 是我們已上架課程的主視覺資料庫，目前收了 184 張（2021–2026）。每張主視覺都依同一套欄位歸檔在 Google 試算表：主色、輔色、強調色、主體類型、場景類型、密度、文字安全區、視覺系統，網頁即時讀取這份表。\nThe Key Visual Library is a database of every published course visual, 184 of them from 2021 to 2026. Each one is logged in a Google Sheet with the same fields: primary, secondary and accent colour, subject type, scene type, density, text safe zone and visual system. The page reads that sheet live."
-    },
-    {
-      "t": "p",
-      "text": "使用流程：\n1. 縮圖牆：左欄依課程分類，上方是全部主視覺的主色條碼，依色相排列。\n2. 篩選：點一個色相（例如藍），只留下主色、輔色或強調色有用到它的主視覺，再疊年份、主體、場景、密度。\n3. 單張分析：點開一張，看三個色票（可複製色碼）、各欄位分析，以及配色接近的相似主視覺。\n4. 分析頁：各年份主色條碼、分類 × 色相分布、最常見的「場景 × 主體 × 密度」組合。開新課之前，先看哪些色相和構圖已經用很多。\nHow it works:\n1. Gallery: categories on the left, and a barcode of every visual's main colour sorted by hue across the top.\n2. Filter: pick a hue, say blue, to keep only visuals that use it as a primary, secondary or accent colour, then narrow by year, subject, scene or density.\n3. Detail: open a visual to see its three swatches (click to copy), the full analysis and visually similar key visuals.\n4. Analysis: main-colour barcodes by year, category by hue, and the most common scene, subject and density combinations, so a new course can steer clear of what has been used a lot."
+      "text": "為了讓主視覺提案更快、也更有依據，我和 Claude 協作，把團隊累積的 184 張主視覺（2021–2026）整理成主視覺 Library。每張都依主色、輔色、強調色、主體類型、場景類型、密度、文字安全區、視覺系統歸檔在 Google 試算表，網頁即時讀取這份表。\nTo make key-visual proposals faster and better grounded, I worked with Claude to turn the team’s 184 published key visuals (2021–2026) into the Key Visual Library. Each one is logged in a Google Sheet with the same fields: primary, secondary and accent colour, subject type, scene type, density, text safe zone and visual system, and the page reads that sheet live."
     },
     {
       "t": "img",
